@@ -80,6 +80,7 @@ Building modern web applications and practical cybersecurity tooling at **S4Tech
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**sec&#8209;header&#8209;auditor**](https://github.com/0-d3y/sec-header-auditor) | Interactive OWASP HTTP security header &amp; CSP auditor with hardening configs. | `React` · `TypeScript` |
 | [**DarkCrawler**](https://github.com/0-d3y/DarkCrawler) | Web reconnaissance crawler mapping site structures with HTML reports. | `Shell` · `OSINT` |
 | [**Packet&#8209;Sniffer**](https://github.com/0-d3y/Packet-Sniffer) | Real-time network packet analyzer built with Scapy for terminal diagnostics. | `Python` · `Scapy` |
 | [**sami_ai**](https://github.com/0-d3y/sami_ai) | Lightweight AI developer library for automation and rapid prototyping. | `Python` · `AI` |
