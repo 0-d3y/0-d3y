@@ -1,57 +1,62 @@
 <svg width="830" height="164" viewBox="0 0 830 164" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    <linearGradient id="oBg" x1="0" y1="0" x2="830" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0E17"/>
+      <stop offset="100%" stop-color="#0F1624"/>
+    </linearGradient>
     <clipPath id="langBar">
       <rect x="24" y="116" width="782" height="8" rx="4"/>
+    </clipPath>
+    <clipPath id="oClip">
+      <rect x="0.5" y="0.5" width="829" height="163" rx="12"/>
     </clipPath>
   </defs>
 
   <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
   </style>
 
-  <!-- Native GitHub Dark Surface -->
-  <rect x="0.5" y="0.5" width="829" height="163" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <g clip-path="url(#oClip)">
+    <rect width="830" height="164" fill="url(#oBg)"/>
 
-  <!-- Top Metric Columns (4 equal dividers across 782px) -->
-  <!-- Column 1: Stars -->
-  <text x="24" y="34" fill="#8B949E" font-size="12" font-weight="500" class="sans">Total Stars</text>
-  <text x="24" y="66" fill="#F0F6FC" font-size="26" font-weight="600" class="sans">446</text>
-  <text x="24" y="84" fill="#8B949E" font-size="11.5" class="sans">across public repos</text>
-  <line x1="215" y1="22" x2="215" y2="88" stroke="#21262D" stroke-width="1"/>
+    <!-- Column 1: Stars -->
+    <text x="24" y="34" fill="#94A3B8" font-size="11.5" font-weight="500" class="sans">Total Stars</text>
+    <text x="24" y="66" fill="#F8FAFC" font-size="26" font-weight="700" class="sans">446</text>
+    <text x="24" y="84" fill="#64748B" font-size="11.5" class="sans">across public repos</text>
+    <line x1="215" y1="22" x2="215" y2="88" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Column 2: Followers -->
-  <text x="235" y="34" fill="#8B949E" font-size="12" font-weight="500" class="sans">Followers</text>
-  <text x="235" y="66" fill="#F0F6FC" font-size="26" font-weight="600" class="sans">161</text>
-  <text x="235" y="84" fill="#58A6FF" font-size="11.5" class="sans">Top 20 in Yemen</text>
-  <line x1="415" y1="22" x2="415" y2="88" stroke="#21262D" stroke-width="1"/>
+    <!-- Column 2: Followers -->
+    <text x="235" y="34" fill="#94A3B8" font-size="11.5" font-weight="500" class="sans">Followers</text>
+    <text x="235" y="66" fill="#F8FAFC" font-size="26" font-weight="700" class="sans">161</text>
+    <text x="235" y="84" fill="#10B981" font-size="11.5" class="sans">Top 20 in Yemen</text>
+    <line x1="415" y1="22" x2="415" y2="88" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Column 3: Public Repos -->
-  <text x="435" y="34" fill="#8B949E" font-size="12" font-weight="500" class="sans">Public Repositories</text>
-  <text x="435" y="66" fill="#F0F6FC" font-size="26" font-weight="600" class="sans">55</text>
-  <text x="435" y="84" fill="#8B949E" font-size="11.5" class="sans">open-source tools</text>
-  <line x1="615" y1="22" x2="615" y2="88" stroke="#21262D" stroke-width="1"/>
+    <!-- Column 3: Public Repos -->
+    <text x="435" y="34" fill="#94A3B8" font-size="11.5" font-weight="500" class="sans">Public Repositories</text>
+    <text x="435" y="66" fill="#F8FAFC" font-size="26" font-weight="700" class="sans">55</text>
+    <text x="435" y="84" fill="#64748B" font-size="11.5" class="sans">open-source tools</text>
+    <line x1="615" y1="22" x2="615" y2="88" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Column 4: Forks -->
-  <text x="635" y="34" fill="#8B949E" font-size="12" font-weight="500" class="sans">Total Forks</text>
-  <text x="635" y="66" fill="#F0F6FC" font-size="26" font-weight="600" class="sans">75</text>
-  <text x="635" y="84" fill="#8B949E" font-size="11.5" class="mono">updated 2026-12-28</text>
+    <!-- Column 4: Forks -->
+    <text x="635" y="34" fill="#94A3B8" font-size="11.5" font-weight="500" class="sans">Total Forks</text>
+    <text x="635" y="66" fill="#F8FAFC" font-size="26" font-weight="700" class="sans">75</text>
+    <text x="635" y="84" fill="#64748B" font-size="11.5" class="mono">updated 2026-12-28</text>
 
-  <!-- Divider -->
-  <line x1="24" y1="100" x2="806" y2="100" stroke="#21262D" stroke-width="1"/>
+    <line x1="24" y1="100" x2="806" y2="100" stroke="#1E293B" stroke-width="1"/>
 
-  <!-- Language Distribution Bar -->
-  <g clip-path="url(#langBar)">
+    <g clip-path="url(#langBar)">
     <rect x="24.0" y="116" width="645.1" height="8" fill="#3572A5"/>
     <rect x="669.1" y="116" width="97.8" height="8" fill="#89E051"/>
     <rect x="766.9" y="116" width="39.1" height="8" fill="#4F5D95"/>
-  </g>
+    </g>
 
-  <!-- Language Legend -->
   <circle cx="29" cy="142" r="4" fill="#3572A5"/>
-  <text x="39" y="146" fill="#C9D1D9" font-size="12" class="sans">Python <tspan fill="#8B949E">82.5%</tspan></text>
+  <text x="39" y="146" fill="#CBD5E1" font-size="12" class="sans">Python <tspan fill="#64748B">82.5%</tspan></text>
   <circle cx="171" cy="142" r="4" fill="#89E051"/>
-  <text x="181" y="146" fill="#C9D1D9" font-size="12" class="sans">Shell <tspan fill="#8B949E">12.5%</tspan></text>
+  <text x="181" y="146" fill="#CBD5E1" font-size="12" class="sans">Shell <tspan fill="#64748B">12.5%</tspan></text>
   <circle cx="313" cy="142" r="4" fill="#4F5D95"/>
-  <text x="323" y="146" fill="#C9D1D9" font-size="12" class="sans">PHP <tspan fill="#8B949E">5.0%</tspan></text>
+  <text x="323" y="146" fill="#CBD5E1" font-size="12" class="sans">PHP <tspan fill="#64748B">5.0%</tspan></text>
+  </g>
+  <rect x="0.5" y="0.5" width="829" height="163" rx="12" stroke="#222E44" stroke-width="1"/>
 </svg>

@@ -1,0 +1,90 @@
+<svg width="830" height="210" viewBox="0 0 830 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="830" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0E17"/>
+      <stop offset="100%" stop-color="#0F1624"/>
+    </linearGradient>
+    <radialGradient id="subtleSheen" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 20) rotate(145) scale(360 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topEdge" x1="0" y1="0" x2="830" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="hClip">
+      <rect x="0.5" y="0.5" width="829" height="209" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#hClip)">
+    <rect width="830" height="210" fill="url(#bg)"/>
+    <rect width="830" height="210" fill="url(#subtleSheen)"/>
+    <rect width="830" height="1.5" fill="url(#topEdge)"/>
+
+    <!-- Subtle Architectural Grid Accent on Right -->
+    <line x1="584" y1="0" x2="584" y2="210" stroke="#1E293B" stroke-opacity="0.55" stroke-width="1"/>
+
+    <!-- Left Studio Identity -->
+    <!-- Monogram + Eyebrow -->
+    <g transform="translate(32, 28)">
+      <rect width="30" height="30" rx="7" fill="#131B2B" stroke="#28354D" stroke-width="1"/>
+      <path d="M15 6.5L22.5 10V15.2C22.5 19.3 19.3 22.5 15 23.6C10.7 22.5 7.5 19.3 7.5 15.2V10L15 6.5Z" stroke="#38BDF8" stroke-width="1.4" fill="#38BDF8" fill-opacity="0.1"/>
+      <text x="15" y="18.2" text-anchor="middle" fill="#F8FAFC" font-size="8.5" font-weight="700" class="mono">S4</text>
+
+      <text x="42" y="19.5" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1.6" class="mono">S4TECH  ·  YEMEN  ·  EST. 2016</text>
+    </g>
+
+    <!-- Main Name + Handle -->
+    <text x="32" y="108" fill="#F8FAFC" font-size="38" font-weight="700" letter-spacing="-0.8" class="sans">SaMi</text>
+    <rect x="136" y="79" width="84" height="30" rx="7" fill="#141C2E" stroke="#26334A" stroke-width="1"/>
+    <text x="178" y="99" text-anchor="middle" fill="#93C5FD" font-size="14" font-weight="600" class="mono">@0-d3y</text>
+
+    <!-- Positioning Headline -->
+    <text x="32" y="138" fill="#CBD5E1" font-size="14.5" font-weight="500" class="sans">
+      Full-Stack Web Engineer (React &amp; TypeScript) &amp; Cybersecurity Specialist
+    </text>
+
+    <!-- Refined Domain Pills -->
+    <g transform="translate(32, 158)">
+      <rect width="176" height="26" rx="6" fill="#111827" stroke="#222E44" stroke-width="1"/>
+      <circle cx="13" cy="13" r="3" fill="#38BDF8"/>
+      <text x="24" y="17" fill="#E2E8F0" font-size="11.5" font-weight="500" class="sans">React · TypeScript · Next</text>
+
+      <rect x="186" width="166" height="26" rx="6" fill="#111827" stroke="#222E44" stroke-width="1"/>
+      <circle cx="199" cy="13" r="3" fill="#F43F5E"/>
+      <text x="210" y="17" fill="#E2E8F0" font-size="11.5" font-weight="500" class="sans">AppSec · OSINT · NetSec</text>
+
+      <rect x="362" width="164" height="26" rx="6" fill="#111827" stroke="#222E44" stroke-width="1"/>
+      <circle cx="375" cy="13" r="3" fill="#10B981"/>
+      <text x="386" y="17" fill="#E2E8F0" font-size="11.5" font-weight="500" class="sans">Python · Go · Automation</text>
+    </g>
+
+    <!-- Right Executive Summary Panel -->
+    <g transform="translate(606, 28)">
+      <rect width="194" height="154" rx="10" fill="#111827" fill-opacity="0.85" stroke="#222E44" stroke-width="1"/>
+      <circle cx="18" cy="24" r="3.5" fill="#10B981"/>
+      <text x="29" y="28" fill="#E2E8F0" font-size="11" font-weight="600" letter-spacing="0.9" class="mono">PROFILE SNAPSHOT</text>
+      <line x1="16" y1="42" x2="178" y2="42" stroke="#1E293B" stroke-width="1"/>
+
+      <text x="16" y="66" fill="#64748B" font-size="11" class="sans">Studio</text>
+      <text x="178" y="66" text-anchor="end" fill="#F8FAFC" font-size="12" font-weight="600" class="sans">S4Tech</text>
+
+      <text x="16" y="94" fill="#64748B" font-size="11" class="sans">Yemen Rank</text>
+      <text x="178" y="94" text-anchor="end" fill="#10B981" font-size="12" font-weight="600" class="mono">#20 Followers</text>
+
+      <text x="16" y="122" fill="#64748B" font-size="11" class="sans">Open Source</text>
+      <text x="178" y="122" text-anchor="end" fill="#38BDF8" font-size="12" font-weight="600" class="mono">446+ Stars</text>
+
+      <text x="16" y="142" fill="#64748B" font-size="10.5" class="mono">github.com/0-d3y</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="829" height="209" rx="12" stroke="#222E44" stroke-width="1"/>
+</svg>

@@ -1,0 +1,88 @@
+<svg width="830" height="226" viewBox="0 0 830 226" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rBg" x1="0" y1="0" x2="830" y2="226" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0E17"/>
+      <stop offset="100%" stop-color="#0F1624"/>
+    </linearGradient>
+    <clipPath id="flagClip">
+      <rect x="24" y="21" width="24" height="16" rx="3"/>
+    </clipPath>
+    <clipPath id="rClip">
+      <rect x="0.5" y="0.5" width="829" height="225" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#rClip)">
+    <rect width="830" height="226" fill="url(#rBg)"/>
+
+    <!-- Yemen Flag Vector -->
+    <g clip-path="url(#flagClip)">
+      <rect x="24" y="21" width="24" height="5.4" fill="#CE1126"/>
+      <rect x="24" y="26.4" width="24" height="5.3" fill="#FFFFFF"/>
+      <rect x="24" y="31.7" width="24" height="5.3" fill="#111827"/>
+    </g>
+    <rect x="24" y="21" width="24" height="16" rx="3" stroke="#334155" stroke-width="0.8"/>
+
+    <!-- Header -->
+    <text x="58" y="34" fill="#F8FAFC" font-size="14.5" font-weight="600" class="sans">Yemen GitHub Rankings</text>
+    <text x="806" y="34" text-anchor="end" fill="#64748B" font-size="11.5" class="mono">931 tracked developers · synced 2026-12-28</text>
+
+    <!-- Tile 1: Followers Rank in Yemen -->
+    <g transform="translate(24, 52)">
+      <rect width="250" height="136" rx="10" fill="#111827" stroke="#222E44" stroke-width="1"/>
+      <text x="16" y="26" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">FOLLOWERS RANK</text>
+      <rect x="168" y="12" width="66" height="20" rx="5" fill="#07271E" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="201" y="25.5" text-anchor="middle" fill="#34D399" font-size="10" font-weight="700" class="mono">TOP 2.1%</text>
+
+      <text x="16" y="72" fill="#F8FAFC" font-size="34" font-weight="700" class="sans">#20</text>
+      <text x="86" y="72" fill="#64748B" font-size="13" font-weight="500" class="mono">/ 931</text>
+
+      <text x="16" y="96" fill="#CBD5E1" font-size="12" class="sans">161 followers in Yemen</text>
+
+      <rect x="16" y="112" width="218" height="6" rx="3" fill="#1E293B"/>
+      <rect x="16" y="112" width="211.6" height="6" rx="3" fill="#10B981"/>
+    </g>
+
+    <!-- Tile 2: Public Contributions Rank in Yemen -->
+    <g transform="translate(290, 52)">
+      <rect width="250" height="136" rx="10" fill="#111827" stroke="#222E44" stroke-width="1"/>
+      <text x="16" y="26" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">PUBLIC COMMITS</text>
+      <rect x="164" y="12" width="70" height="20" rx="5" fill="#0B1E33" stroke="#38BDF8" stroke-opacity="0.4"/>
+      <text x="199" y="25.5" text-anchor="middle" fill="#7DD3FC" font-size="10" font-weight="700" class="mono">TOP 63.6%</text>
+
+      <text x="16" y="72" fill="#F8FAFC" font-size="34" font-weight="700" class="sans">#592</text>
+      <text x="104" y="72" fill="#64748B" font-size="13" font-weight="500" class="mono">/ 931</text>
+
+      <text x="16" y="96" fill="#CBD5E1" font-size="12" class="sans">2 indexed public contribs</text>
+
+      <rect x="16" y="112" width="218" height="6" rx="3" fill="#1E293B"/>
+      <rect x="16" y="112" width="78.9" height="6" rx="3" fill="#38BDF8"/>
+    </g>
+
+    <!-- Tile 3: Total Contributions Rank in Yemen -->
+    <g transform="translate(556, 52)">
+      <rect width="250" height="136" rx="10" fill="#111827" stroke="#222E44" stroke-width="1"/>
+      <text x="16" y="26" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="0.8" class="mono">TOTAL COMMITS</text>
+      <rect x="164" y="12" width="70" height="20" rx="5" fill="#171636" stroke="#818CF8" stroke-opacity="0.4"/>
+      <text x="199" y="25.5" text-anchor="middle" fill="#C7D2FE" font-size="10" font-weight="700" class="mono">TOP 71.8%</text>
+
+      <text x="16" y="72" fill="#F8FAFC" font-size="34" font-weight="700" class="sans">#668</text>
+      <text x="104" y="72" fill="#64748B" font-size="13" font-weight="500" class="mono">/ 931</text>
+
+      <text x="16" y="96" fill="#CBD5E1" font-size="12" class="sans">2 indexed total contribs</text>
+
+      <rect x="16" y="112" width="218" height="6" rx="3" fill="#1E293B"/>
+      <rect x="16" y="112" width="61.3" height="6" rx="3" fill="#818CF8"/>
+    </g>
+
+    <!-- Bottom Caption -->
+    <text x="24" y="210" fill="#64748B" font-size="11" class="sans">Source: gayanvoice/top-github-users (Yemen Leaderboard)</text>
+    <text x="806" y="210" text-anchor="end" fill="#64748B" font-size="11" class="mono">AUTO-UPDATED DAILY</text>
+  </g>
+  <rect x="0.5" y="0.5" width="829" height="225" rx="12" stroke="#222E44" stroke-width="1"/>
+</svg>
