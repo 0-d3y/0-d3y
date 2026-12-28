@@ -1,0 +1,37 @@
+<svg width="1200" height="110" viewBox="0 0 1200 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1322"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="footerAccent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#9B5DE5"/>
+      <stop offset="70%" stop-color="#FF2E63"/>
+      <stop offset="100%" stop-color="#FF2E63" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="2" y="2" width="1196" height="106" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .font-sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="110" fill="url(#footerBg)"/>
+    <rect x="0" y="0" width="1200" height="2" fill="url(#footerAccent)"/>
+    <text x="600" y="48" text-anchor="middle" fill="#E6EDF3" font-size="16" font-weight="600" letter-spacing="0.4" class="font-sans">
+      "Build like a creator. Defend like an engineer. Learn like a student."
+    </text>
+    <text x="600" y="78" text-anchor="middle" fill="#64748B" font-size="12" letter-spacing="1.6" class="font-mono">
+      S4TECH  •  SAMI (0-D3Y)  •  YEMEN  •  OPEN SOURCE &amp; CYBERSECURITY
+    </text>
+    <rect x="0" y="108" width="1200" height="2" fill="url(#footerAccent)"/>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="107" rx="14" stroke="#1E293B" stroke-width="1.2"/>
+</svg>
