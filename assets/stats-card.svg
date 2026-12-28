@@ -1,98 +1,57 @@
-<svg width="1200" height="288" viewBox="0 0 1200 288" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="830" height="164" viewBox="0 0 830 164" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="sBg" x1="0" y1="0" x2="1200" y2="288" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#060911"/>
-      <stop offset="100%" stop-color="#0B1120"/>
-    </linearGradient>
-    <linearGradient id="sTop" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F43F5E"/>
-      <stop offset="50%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#00E5A0"/>
-    </linearGradient>
-    <clipPath id="sClip">
-      <rect x="1" y="1" width="1198" height="286" rx="16"/>
-    </clipPath>
-    <clipPath id="langClip">
-      <rect x="32" y="218" width="1136" height="10" rx="5"/>
+    <clipPath id="langBar">
+      <rect x="24" y="116" width="782" height="8" rx="4"/>
     </clipPath>
   </defs>
 
   <style>
-    .sans { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
-    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
   </style>
 
-  <g clip-path="url(#sClip)">
-    <rect width="1200" height="288" fill="url(#sBg)"/>
-    <rect width="1200" height="2.5" fill="url(#sTop)"/>
+  <!-- Native GitHub Dark Surface -->
+  <rect x="0.5" y="0.5" width="829" height="163" rx="8" fill="#0D1117" stroke="#30363D"/>
 
-    <!-- Header -->
-    <circle cx="40" cy="36" r="4.5" fill="#00E5A0"/>
-    <text x="54" y="41" fill="#F8FAFC" font-size="15.5" font-weight="700" class="sans">0-d3y // Live GitHub Telemetry</text>
-    <text x="1168" y="41" text-anchor="end" fill="#64748B" font-size="11.5" letter-spacing="1" class="mono">SYNCED DAILY  ·  2026-12-28 UTC</text>
+  <!-- Top Metric Columns (4 equal dividers across 782px) -->
+  <!-- Column 1: Stars -->
+  <text x="24" y="34" fill="#8B949E" font-size="12" font-weight="500" class="sans">Total Stars</text>
+  <text x="24" y="66" fill="#F0F6FC" font-size="26" font-weight="600" class="sans">446</text>
+  <text x="24" y="84" fill="#8B949E" font-size="11.5" class="sans">across public repos</text>
+  <line x1="215" y1="22" x2="215" y2="88" stroke="#21262D" stroke-width="1"/>
 
-    <!-- 4 KPI Bento Tiles -->
-    <!-- Tile 1: Total Stars -->
-    <g transform="translate(32, 64)">
-      <rect width="272" height="110" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
-      <rect x="18" y="18" width="32" height="32" rx="8" fill="#1F180B" stroke="#F59E0B" stroke-opacity="0.35"/>
-      <path d="M34 26L36.4 30.8L41.7 31.6L37.8 35.3L38.8 40.6L34 38.1L29.2 40.6L30.2 35.3L26.3 31.6L31.6 30.8L34 26Z" stroke="#F59E0B" stroke-width="1.5" stroke-linejoin="round"/>
-      <text x="62" y="38" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">TOTAL STARS</text>
-      <text x="18" y="84" fill="#FBBF24" font-size="34" font-weight="800" class="sans">446</text>
-      <text x="18" y="100" fill="#64748B" font-size="11" class="mono">across public repos</text>
-    </g>
+  <!-- Column 2: Followers -->
+  <text x="235" y="34" fill="#8B949E" font-size="12" font-weight="500" class="sans">Followers</text>
+  <text x="235" y="66" fill="#F0F6FC" font-size="26" font-weight="600" class="sans">161</text>
+  <text x="235" y="84" fill="#58A6FF" font-size="11.5" class="sans">Top 20 in Yemen</text>
+  <line x1="415" y1="22" x2="415" y2="88" stroke="#21262D" stroke-width="1"/>
 
-    <!-- Tile 2: Followers -->
-    <g transform="translate(320, 64)">
-      <rect width="272" height="110" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
-      <rect x="18" y="18" width="32" height="32" rx="8" fill="#07221B" stroke="#00E5A0" stroke-opacity="0.35"/>
-      <circle cx="34" cy="31" r="4" stroke="#00E5A0" stroke-width="1.5"/>
-      <path d="M26.5 41C27.5 37.8 30.4 36.2 34 36.2C37.6 36.2 40.5 37.8 41.5 41" stroke="#00E5A0" stroke-width="1.5" stroke-linecap="round"/>
-      <text x="62" y="38" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">FOLLOWERS</text>
-      <text x="18" y="84" fill="#00E5A0" font-size="34" font-weight="800" class="sans">161</text>
-      <text x="18" y="100" fill="#00E5A0" font-size="11" class="mono">Top 20 Yemen Leaderboard</text>
-    </g>
+  <!-- Column 3: Public Repos -->
+  <text x="435" y="34" fill="#8B949E" font-size="12" font-weight="500" class="sans">Public Repositories</text>
+  <text x="435" y="66" fill="#F0F6FC" font-size="26" font-weight="600" class="sans">55</text>
+  <text x="435" y="84" fill="#8B949E" font-size="11.5" class="sans">open-source tools</text>
+  <line x1="615" y1="22" x2="615" y2="88" stroke="#21262D" stroke-width="1"/>
 
-    <!-- Tile 3: Public Repos -->
-    <g transform="translate(608, 64)">
-      <rect width="272" height="110" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
-      <rect x="18" y="18" width="32" height="32" rx="8" fill="#0B192C" stroke="#38BDF8" stroke-opacity="0.35"/>
-      <rect x="27" y="27" width="14" height="14" rx="3" stroke="#38BDF8" stroke-width="1.5"/>
-      <path d="M27 32H41" stroke="#38BDF8" stroke-width="1.5"/>
-      <text x="62" y="38" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">PUBLIC REPOS</text>
-      <text x="18" y="84" fill="#38BDF8" font-size="34" font-weight="800" class="sans">55</text>
-      <text x="18" y="100" fill="#64748B" font-size="11" class="mono">75 total forks</text>
-    </g>
+  <!-- Column 4: Forks -->
+  <text x="635" y="34" fill="#8B949E" font-size="12" font-weight="500" class="sans">Total Forks</text>
+  <text x="635" y="66" fill="#F0F6FC" font-size="26" font-weight="600" class="sans">75</text>
+  <text x="635" y="84" fill="#8B949E" font-size="11.5" class="mono">updated 2026-12-28</text>
 
-    <!-- Tile 4: Contributions -->
-    <g transform="translate(896, 64)">
-      <rect width="272" height="110" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
-      <rect x="18" y="18" width="32" height="32" rx="8" fill="#230E1A" stroke="#F43F5E" stroke-opacity="0.35"/>
-      <path d="M25 34H29L31.5 28L35 40L37.5 34H43" stroke="#F43F5E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="62" y="38" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">CONTRIBUTIONS</text>
-      <text x="18" y="84" fill="#F43F5E" font-size="34" font-weight="800" class="sans">6</text>
-      <text x="18" y="100" fill="#64748B" font-size="11" class="mono">rolling 12-month window</text>
-    </g>
+  <!-- Divider -->
+  <line x1="24" y1="100" x2="806" y2="100" stroke="#21262D" stroke-width="1"/>
 
-    <!-- Language Spectrum -->
-    <text x="32" y="204" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">PRIMARY REPOSITORY LANGUAGES</text>
-    <g clip-path="url(#langClip)">
-      <rect x="32.0" y="218" width="937.2" height="10" fill="#38BDF8"/>
-      <rect x="969.2" y="218" width="142.0" height="10" fill="#00E5A0"/>
-      <rect x="1111.2" y="218" width="56.8" height="10" fill="#818CF8"/>
-    </g>
-
-    <rect x="32" y="242" width="164" height="24" rx="6" fill="#0D1424" stroke="#1E293B"/>
-    <circle cx="46" cy="254" r="4" fill="#38BDF8"/>
-    <text x="57" y="258" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">Python 82.5%</text>
-
-    <rect x="208" y="242" width="164" height="24" rx="6" fill="#0D1424" stroke="#1E293B"/>
-    <circle cx="222" cy="254" r="4" fill="#00E5A0"/>
-    <text x="233" y="258" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">Shell 12.5%</text>
-
-    <rect x="384" y="242" width="164" height="24" rx="6" fill="#0D1424" stroke="#1E293B"/>
-    <circle cx="398" cy="254" r="4" fill="#818CF8"/>
-    <text x="409" y="258" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">PHP 5.0%</text>
+  <!-- Language Distribution Bar -->
+  <g clip-path="url(#langBar)">
+    <rect x="24.0" y="116" width="645.1" height="8" fill="#3572A5"/>
+    <rect x="669.1" y="116" width="97.8" height="8" fill="#89E051"/>
+    <rect x="766.9" y="116" width="39.1" height="8" fill="#4F5D95"/>
   </g>
-  <rect x="1" y="1" width="1198" height="286" rx="16" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Language Legend -->
+  <circle cx="29" cy="142" r="4" fill="#3572A5"/>
+  <text x="39" y="146" fill="#C9D1D9" font-size="12" class="sans">Python <tspan fill="#8B949E">82.5%</tspan></text>
+  <circle cx="171" cy="142" r="4" fill="#89E051"/>
+  <text x="181" y="146" fill="#C9D1D9" font-size="12" class="sans">Shell <tspan fill="#8B949E">12.5%</tspan></text>
+  <circle cx="313" cy="142" r="4" fill="#4F5D95"/>
+  <text x="323" y="146" fill="#C9D1D9" font-size="12" class="sans">PHP <tspan fill="#8B949E">5.0%</tspan></text>
 </svg>
