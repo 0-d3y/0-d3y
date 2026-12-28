@@ -1,139 +1,103 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="SaMi // 0-d3y — S4Tech Banner" width="100%" />
+  <img src="./assets/header.svg" alt="SaMi (@0-d3y) — Full-Stack Web Engineer & Cybersecurity Specialist" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
 
+[![Telegram](https://img.shields.io/badge/Telegram-@ye__7q-0D1424?style=for-the-badge&logo=telegram&logoColor=38BDF8&labelColor=060911)](https://t.me/ye_7q)
+[![Instagram](https://img.shields.io/badge/Instagram-@ye.rip-0D1424?style=for-the-badge&logo=instagram&logoColor=F43F5E&labelColor=060911)](https://www.instagram.com/ye.rip)
+[![X / Twitter](https://img.shields.io/badge/X-@Linux__ye-0D1424?style=for-the-badge&logo=x&logoColor=FFFFFF&labelColor=060911)](https://twitter.com/Linux_ye)
+[![YouTube](https://img.shields.io/badge/YouTube-@0.d3y-0D1424?style=for-the-badge&logo=youtube&logoColor=F43F5E&labelColor=060911)](https://www.youtube.com/@0.d3y)
+[![S4Tech Blog](https://img.shields.io/badge/S4Tech-Blog-0D1424?style=for-the-badge&logo=blogger&logoColor=00E5A0&labelColor=060911)](https://S4Tech-ye.blogspot.com)
+
+<br/>
+
 [![Yemen GitHub Ranking](https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/yemen/0-d3y.svg)](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/yemen.md#0-d3y)
 [![Committers.top Yemen](https://user-badge.committers.top/yemen/0-d3y.svg)](https://committers.top/yemen)
-[![Profile Views](https://komarev.com/ghpvc/?username=0-d3y&label=PROFILE+VIEWS&color=00F5D4&style=for-the-badge)](https://github.com/0-d3y)
-[![S4Tech Blog](https://img.shields.io/badge/S4Tech-Blog-FF2E63?style=for-the-badge&logo=blogger&logoColor=white)](https://S4Tech-ye.blogspot.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=0-d3y&label=VIEWS&color=00E5A0&style=for-the-badge)](https://github.com/0-d3y)
 
 </div>
 
----
-
-## ⚡ Operator Profile
-
-```yaml
-operator:
-  name: "SaMi (0-d3y)"
-  organization: "S4Tech — Cybersecurity & Software Engineering"
-  location: "Yemen 🇾🇪"
-  experience: "Cybersecurity & Software Engineering since 2016"
-  mission: "Designing secure web applications, OSINT & network analysis tools, and developer automation."
-  specialties:
-    - Web Application Development & AppSec
-    - Security Research, Vulnerability Assessment & Threat Analysis
-    - OSINT, Network Diagnostics & Automation Engineering
-    - AI-Powered Developer Libraries & CLI Tooling
-```
-
----
-
-## 🧰 Engineering & Security Stack
+<br/>
 
 <div align="center">
-
-### 💻 Languages & Frameworks
-<p>
-  <img src="https://skillicons.dev/icons?i=python,go,bash,php,nodejs,js,html,css,ruby&theme=dark" alt="Languages and Frameworks" />
-</p>
-
-### 🛡️ Security, Networking & OSINT
-<p>
-  <img src="https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00F5D4" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=FF6633" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Metasploit-0D1117?style=for-the-badge&logo=metasploit&logoColor=00F5D4" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Wireshark_%26_Scapy-0D1117?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark &amp; Scapy" />
-  <img src="https://img.shields.io/badge/Shodan-0D1117?style=for-the-badge&logo=shodan&logoColor=FF2E63" alt="Shodan" />
-  <img src="https://img.shields.io/badge/Maltego-0D1117?style=for-the-badge&logo=maltego&logoColor=00F5D4" alt="Maltego" />
-  <img src="https://img.shields.io/badge/OWASP-0D1117?style=for-the-badge&logo=owasp&logoColor=FFFFFF" alt="OWASP" />
-</p>
-
-### 🛠️ Developer Environment & Design
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,git,github,githubactions,vscode,docker,figma,xd&theme=dark" alt="Tools and Design" />
-</p>
-
+  <img src="./assets/pillars.svg" alt="Core Engineering Domains — Full-Stack Web, Cybersecurity & Automation" width="100%" />
 </div>
 
----
+<br/>
 
-## 🚀 Featured Open-Source Projects
+<div align="center">
+  <img src="./assets/tech-stack.svg" alt="Technology & Security Matrix" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,tailwind,js,nodejs,python,go,bash,php,linux,docker,githubactions,vscode,figma&perline=15&theme=dark" alt="Core Stack Icons" />
+</div>
+
+<br/>
+
+### 🚀 Selected Open-Source Work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/0-d3y/DarkCrawler">🕸️ DarkCrawler</a></h3>
-      <p>Deep web reconnaissance crawler that maps site directory structures, identifies sensitive endpoints, and exports interactive HTML reports.</p>
-      <p>
-        <img src="https://img.shields.io/github/stars/0-d3y/DarkCrawler?style=flat-square&color=FBBF24" alt="Stars" />
-        <img src="https://img.shields.io/github/languages/top/0-d3y/DarkCrawler?style=flat-square&color=89E051" alt="Language" />
-      </p>
+      <a href="https://github.com/0-d3y/DarkCrawler"><strong>🕸️ DarkCrawler</strong></a><br/>
+      <sub>Deep web reconnaissance crawler mapping site structures and generating interactive HTML audit reports.</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/0-d3y/DarkCrawler?style=flat-square&color=F59E0B&labelColor=0D1424" alt="Stars" />
+      <img src="https://img.shields.io/badge/Shell-OSINT-00E5A0?style=flat-square&labelColor=0D1424" alt="Shell OSINT" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/0-d3y/Packet-Sniffer">📡 Packet-Sniffer</a></h3>
-      <p>Open-source Python network packet analyzer powered by <code>Scapy</code> with real-time protocol inspection and clean colored CLI output.</p>
-      <p>
-        <img src="https://img.shields.io/github/stars/0-d3y/Packet-Sniffer?style=flat-square&color=FBBF24" alt="Stars" />
-        <img src="https://img.shields.io/github/languages/top/0-d3y/Packet-Sniffer?style=flat-square&color=3572A5" alt="Language" />
-      </p>
+      <a href="https://github.com/0-d3y/Packet-Sniffer"><strong>📡 Packet-Sniffer</strong></a><br/>
+      <sub>Python network traffic analyzer built with <code>Scapy</code> for real-time packet inspection and colorized CLI telemetry.</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/0-d3y/Packet-Sniffer?style=flat-square&color=F59E0B&labelColor=0D1424" alt="Stars" />
+      <img src="https://img.shields.io/badge/Python-NetSec-38BDF8?style=flat-square&labelColor=0D1424" alt="Python NetSec" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/0-d3y/sami_ai">🤖 sami_ai</a></h3>
-      <p>Lightweight AI utility library built to accelerate automation workflows, smart tooling, and rapid software prototyping.</p>
-      <p>
-        <img src="https://img.shields.io/github/stars/0-d3y/sami_ai?style=flat-square&color=FBBF24" alt="Stars" />
-        <img src="https://img.shields.io/badge/Focus-AI_Automation-00F5D4?style=flat-square" alt="Focus" />
-      </p>
+      <a href="https://github.com/0-d3y/sami_ai"><strong>🤖 sami_ai</strong></a><br/>
+      <sub>Lightweight AI developer library accelerating automation pipelines and rapid software prototyping.</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/0-d3y/sami_ai?style=flat-square&color=F59E0B&labelColor=0D1424" alt="Stars" />
+      <img src="https://img.shields.io/badge/AI-Automation-00E5A0?style=flat-square&labelColor=0D1424" alt="AI Automation" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/0-d3y/Hash-Tools">🔐 Hash-Tools</a></h3>
-      <p>Cryptographic hash inspection and analysis toolkit supporting MD5, SHA-1, and SHA-256 verification workflows.</p>
-      <p>
-        <img src="https://img.shields.io/github/stars/0-d3y/Hash-Tools?style=flat-square&color=FBBF24" alt="Stars" />
-        <img src="https://img.shields.io/github/languages/top/0-d3y/Hash-Tools?style=flat-square&color=3572A5" alt="Language" />
-      </p>
+      <a href="https://github.com/0-d3y/Hash-Tools"><strong>🔐 Hash-Tools</strong></a><br/>
+      <sub>Cryptographic hash inspection and verification toolkit supporting MD5, SHA-1, and SHA-256 analysis.</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/0-d3y/Hash-Tools?style=flat-square&color=F59E0B&labelColor=0D1424" alt="Stars" />
+      <img src="https://img.shields.io/badge/Python-Crypto-F43F5E?style=flat-square&labelColor=0D1424" alt="Python Crypto" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/0-d3y/LibChecker">📦 LibChecker</a></h3>
-      <p>Python dependency manager and pip cache optimizer designed for clean Termux and Linux developer environments.</p>
-      <p>
-        <img src="https://img.shields.io/github/stars/0-d3y/LibChecker?style=flat-square&color=FBBF24" alt="Stars" />
-        <img src="https://img.shields.io/github/languages/top/0-d3y/LibChecker?style=flat-square&color=3572A5" alt="Language" />
-      </p>
+      <a href="https://github.com/0-d3y/LibChecker"><strong>📦 LibChecker</strong></a><br/>
+      <sub>Python dependency manager &amp; pip cache optimizer engineered for clean Linux and Termux setups.</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/0-d3y/LibChecker?style=flat-square&color=F59E0B&labelColor=0D1424" alt="Stars" />
+      <img src="https://img.shields.io/badge/Python-CLI-38BDF8?style=flat-square&labelColor=0D1424" alt="Python CLI" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/0-d3y/IP-Lookup-Bot">🌍 IP-Lookup-Bot</a></h3>
-      <p>Telegram OSINT &amp; networking bot returning geolocation, ASN/network ownership, and timezone intelligence for public IPs.</p>
-      <p>
-        <img src="https://img.shields.io/github/stars/0-d3y/IP-Lookup-Bot?style=flat-square&color=FBBF24" alt="Stars" />
-        <img src="https://img.shields.io/github/languages/top/0-d3y/IP-Lookup-Bot?style=flat-square&color=3572A5" alt="Language" />
-      </p>
+      <a href="https://github.com/0-d3y/IP-Lookup-Bot"><strong>🌍 IP-Lookup-Bot</strong></a><br/>
+      <sub>Telegram OSINT bot delivering real-time IP geolocation, ASN/network intelligence, and timezone metadata.</sub><br/><br/>
+      <img src="https://img.shields.io/github/stars/0-d3y/IP-Lookup-Bot?style=flat-square&color=F59E0B&labelColor=0D1424" alt="Stars" />
+      <img src="https://img.shields.io/badge/Python-Telegram_Bot-38BDF8?style=flat-square&labelColor=0D1424" alt="Telegram Bot" />
     </td>
   </tr>
 </table>
 
----
-
-## 📊 Live GitHub Intelligence
+<br/>
 
 <div align="center">
-  <img src="./assets/stats-card.svg" alt="0-d3y Live GitHub Intelligence Card" width="100%" />
+  <img src="./assets/stats-card.svg" alt="0-d3y Live GitHub Telemetry" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
   <a href="https://github.com/0-d3y">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=0-d3y&bg_color=090D16&color=00F5D4&line=FF2E63&point=FFFFFF&area=true&hide_border=true" alt="0-d3y Contribution Activity Graph" width="100%" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=0-d3y&bg_color=060911&color=00E5A0&line=F43F5E&point=38BDF8&area=true&area_color=00E5A0&hide_border=true&radius=12" alt="Contribution Activity Graph" width="100%" />
   </a>
 </div>
 
@@ -147,30 +111,20 @@ operator:
   </picture>
 </div>
 
----
+<br/>
 
-## ⚡ Recent Activity
+<details>
+  <summary><strong>⚡ Live Recent Activity</strong> <sub>(auto-synced daily via GitHub Actions)</sub></summary>
+  <br/>
 
 <!-- RECENT_ACTIVITY:START -->
-- ⚡ Actively building open-source security & web automation tools at **S4Tech**.
+- ⚡ Building full-stack React/TypeScript web apps & open-source security tools at **S4Tech**.
 <!-- RECENT_ACTIVITY:END -->
 
----
-
-## 🌐 Connect & Collaborate
-
-<div align="center">
-
-[![X / Twitter](https://img.shields.io/badge/X_(@Linux__ye)-0D1117?style=for-the-badge&logo=x&logoColor=FFFFFF)](https://twitter.com/Linux_ye)
-[![Telegram](https://img.shields.io/badge/Telegram_(@i__0d3y)-0D1117?style=for-the-badge&logo=telegram&logoColor=2CA5E0)](https://t.me/i_0d3y)
-[![YouTube](https://img.shields.io/badge/YouTube_(@0.d3y)-0D1117?style=for-the-badge&logo=youtube&logoColor=FF2E63)](https://www.youtube.com/@0.d3y)
-[![Instagram](https://img.shields.io/badge/Instagram_(@cyber__77k)-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/cyber_77k)
-[![S4Tech Blog](https://img.shields.io/badge/Blog_(S4Tech)-0D1117?style=for-the-badge&logo=blogger&logoColor=00F5D4)](https://S4Tech-ye.blogspot.com)
-
-</div>
+</details>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="S4Tech Footer" width="100%" />
+  <img src="./assets/footer.svg" alt="S4Tech — SaMi (@0-d3y)" width="100%" />
 </div>

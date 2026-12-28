@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Automated GitHub Profile Intelligence Generator for 0-d3y (S4Tech).
+Automated 1200px Bento GitHub Intelligence Generator for 0-d3y (S4Tech).
 Fetches live GitHub metrics via REST + GraphQL APIs, regenerates
-assets/stats-card.svg, and updates the Recent Activity section in README.md.
-Zero external dependencies (Python 3 standard library only).
+assets/stats-card.svg in the synchronized 1200px obsidian glass grid,
+and updates the Recent Activity section in README.md.
 """
 
 from __future__ import annotations
@@ -25,17 +25,17 @@ STATS_SVG_PATH = ROOT / "assets" / "stats-card.svg"
 README_PATH = ROOT / "README.md"
 
 LANG_COLORS = {
-    "Python": "#3572A5",
-    "Shell": "#89E051",
-    "PHP": "#4F5D95",
-    "JavaScript": "#F1E05A",
+    "Python": "#38BDF8",
     "TypeScript": "#3178C6",
-    "Go": "#00ADD8",
-    "HTML": "#E34C26",
-    "CSS": "#563D7C",
-    "C": "#555555",
-    "Ruby": "#701516",
-    "Rust": "#DEA584",
+    "JavaScript": "#FACC15",
+    "Shell": "#00E5A0",
+    "PHP": "#818CF8",
+    "Go": "#22D3EE",
+    "HTML": "#FB7185",
+    "CSS": "#A78BFA",
+    "C": "#94A3B8",
+    "Ruby": "#F43F5E",
+    "Rust": "#FB923C",
 }
 
 
@@ -81,7 +81,7 @@ def fetch_metrics() -> dict[str, Any]:
         if lang:
             lang_counts[lang] = lang_counts.get(lang, 0) + 1
 
-    sorted_langs = sorted(lang_counts.items(), key=lambda item: item[1], reverse=True)[:5]
+    sorted_langs = sorted(lang_counts.items(), key=lambda item: item[1], reverse=True)[:6]
     total_lang_repos = sum(c for _, c in sorted_langs) or 1
     languages = [
         {
@@ -133,11 +133,11 @@ def fetch_metrics() -> dict[str, Any]:
 def render_stats_svg(metrics: dict[str, Any]) -> str:
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d UTC")
     bar_x = 32.0
-    bar_total_w = 856.0
+    bar_total_w = 1136.0
     bar_rects: list[str] = []
     legend_items: list[str] = []
 
-    langs = metrics["languages"] or [{"name": "Python", "pct": 100.0, "color": "#3572A5"}]
+    langs = metrics["languages"] or [{"name": "Python", "pct": 100.0, "color": "#38BDF8"}]
     cursor_x = bar_x
     for idx, lang in enumerate(langs):
         if idx == len(langs) - 1:
@@ -145,80 +145,107 @@ def render_stats_svg(metrics: dict[str, Any]) -> str:
         else:
             width = round(bar_total_w * (lang["pct"] / 100.0), 1)
         bar_rects.append(
-            f'      <rect x="{cursor_x:.1f}" y="196" width="{width:.1f}" height="10" fill="{lang["color"]}"/>'
+            f'      <rect x="{cursor_x:.1f}" y="218" width="{width:.1f}" height="10" fill="{lang["color"]}"/>'
         )
         cursor_x += width
 
-        leg_x = 38 + idx * 155
+        pill_x = 32 + idx * 176
         safe_name = html.escape(lang["name"])
         legend_items.append(
-            f'    <circle cx="{leg_x}" cy="226" r="4.5" fill="{lang["color"]}"/>\n'
-            f'    <text x="{leg_x + 11}" y="230" fill="#E6EDF3" font-size="12" class="font-mono">'
+            f'    <rect x="{pill_x}" y="242" width="164" height="24" rx="6" fill="#0D1424" stroke="#1E293B"/>\n'
+            f'    <circle cx="{pill_x + 14}" cy="254" r="4" fill="{lang["color"]}"/>\n'
+            f'    <text x="{pill_x + 25}" y="258" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">'
             f'{safe_name} {lang["pct"]:.1f}%</text>'
         )
 
     bar_markup = "\n".join(bar_rects)
     legend_markup = "\n\n".join(legend_items)
 
-    return f"""<svg width="920" height="250" viewBox="0 0 920 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+    return f"""<svg width="1200" height="288" viewBox="0 0 1200 288" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="920" y2="250" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#090D16"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+    <linearGradient id="sBg" x1="0" y1="0" x2="1200" y2="288" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="100%" stop-color="#0B1120"/>
     </linearGradient>
-    <linearGradient id="topAccent" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF2E63"/>
-      <stop offset="50%" stop-color="#9B5DE5"/>
-      <stop offset="100%" stop-color="#00F5D4"/>
+    <linearGradient id="sTop" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F43F5E"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#00E5A0"/>
     </linearGradient>
-    <clipPath id="statsClip">
-      <rect x="1" y="1" width="918" height="248" rx="16"/>
+    <clipPath id="sClip">
+      <rect x="1" y="1" width="1198" height="286" rx="16"/>
     </clipPath>
-    <clipPath id="langBarClip">
-      <rect x="32" y="196" width="856" height="10" rx="5"/>
+    <clipPath id="langClip">
+      <rect x="32" y="218" width="1136" height="10" rx="5"/>
     </clipPath>
   </defs>
 
   <style>
-    .font-sans {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }}
-    .font-mono {{ font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }}
+    .sans {{ font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }}
+    .mono {{ font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }}
   </style>
 
-  <g clip-path="url(#statsClip)">
-    <rect width="920" height="250" fill="url(#cardBg)"/>
-    <rect width="920" height="3" fill="url(#topAccent)"/>
+  <g clip-path="url(#sClip)">
+    <rect width="1200" height="288" fill="url(#sBg)"/>
+    <rect width="1200" height="2.5" fill="url(#sTop)"/>
 
-    <text x="32" y="40" fill="#E6EDF3" font-size="16" font-weight="700" class="font-sans">{html.escape(USERNAME)} // GitHub Live Intelligence</text>
-    <text x="888" y="40" text-anchor="end" fill="#64748B" font-size="11.5" class="font-mono">AUTO-UPDATED DAILY  •  {today}</text>
+    <!-- Header -->
+    <circle cx="40" cy="36" r="4.5" fill="#00E5A0"/>
+    <text x="54" y="41" fill="#F8FAFC" font-size="15.5" font-weight="700" class="sans">{html.escape(USERNAME)} // Live GitHub Telemetry</text>
+    <text x="1168" y="41" text-anchor="end" fill="#64748B" font-size="11.5" letter-spacing="1" class="mono">SYNCED DAILY  ·  {today}</text>
 
-    <rect x="32" y="60" width="202" height="94" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
-    <text x="50" y="86" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1" class="font-mono">TOTAL STARS</text>
-    <text x="50" y="124" fill="#FBBF24" font-size="30" font-weight="800" class="font-sans">{metrics["stars"]:,}</text>
-    <text x="50" y="143" fill="#64748B" font-size="11" class="font-mono">across public repos</text>
+    <!-- 4 KPI Bento Tiles -->
+    <!-- Tile 1: Total Stars -->
+    <g transform="translate(32, 64)">
+      <rect width="272" height="110" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="18" y="18" width="32" height="32" rx="8" fill="#1F180B" stroke="#F59E0B" stroke-opacity="0.35"/>
+      <path d="M34 26L36.4 30.8L41.7 31.6L37.8 35.3L38.8 40.6L34 38.1L29.2 40.6L30.2 35.3L26.3 31.6L31.6 30.8L34 26Z" stroke="#F59E0B" stroke-width="1.5" stroke-linejoin="round"/>
+      <text x="62" y="38" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">TOTAL STARS</text>
+      <text x="18" y="84" fill="#FBBF24" font-size="34" font-weight="800" class="sans">{metrics["stars"]:,}</text>
+      <text x="18" y="100" fill="#64748B" font-size="11" class="mono">across public repos</text>
+    </g>
 
-    <rect x="250" y="60" width="202" height="94" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
-    <text x="268" y="86" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1" class="font-mono">FOLLOWERS</text>
-    <text x="268" y="124" fill="#00F5D4" font-size="30" font-weight="800" class="font-sans">{metrics["followers"]:,}</text>
-    <text x="268" y="143" fill="#00F5D4" font-size="11" class="font-mono">Yemen Leaderboard</text>
+    <!-- Tile 2: Followers -->
+    <g transform="translate(320, 64)">
+      <rect width="272" height="110" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="18" y="18" width="32" height="32" rx="8" fill="#07221B" stroke="#00E5A0" stroke-opacity="0.35"/>
+      <circle cx="34" cy="31" r="4" stroke="#00E5A0" stroke-width="1.5"/>
+      <path d="M26.5 41C27.5 37.8 30.4 36.2 34 36.2C37.6 36.2 40.5 37.8 41.5 41" stroke="#00E5A0" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="62" y="38" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">FOLLOWERS</text>
+      <text x="18" y="84" fill="#00E5A0" font-size="34" font-weight="800" class="sans">{metrics["followers"]:,}</text>
+      <text x="18" y="100" fill="#00E5A0" font-size="11" class="mono">Top 20 Yemen Leaderboard</text>
+    </g>
 
-    <rect x="468" y="60" width="202" height="94" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
-    <text x="486" y="86" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1" class="font-mono">PUBLIC REPOS</text>
-    <text x="486" y="124" fill="#E6EDF3" font-size="30" font-weight="800" class="font-sans">{metrics["public_repos"]:,}</text>
-    <text x="486" y="143" fill="#64748B" font-size="11" class="font-mono">{metrics["forks"]:,} total forks</text>
+    <!-- Tile 3: Public Repos -->
+    <g transform="translate(608, 64)">
+      <rect width="272" height="110" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="18" y="18" width="32" height="32" rx="8" fill="#0B192C" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <rect x="27" y="27" width="14" height="14" rx="3" stroke="#38BDF8" stroke-width="1.5"/>
+      <path d="M27 32H41" stroke="#38BDF8" stroke-width="1.5"/>
+      <text x="62" y="38" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">PUBLIC REPOS</text>
+      <text x="18" y="84" fill="#38BDF8" font-size="34" font-weight="800" class="sans">{metrics["public_repos"]:,}</text>
+      <text x="18" y="100" fill="#64748B" font-size="11" class="mono">{metrics["forks"]:,} total forks</text>
+    </g>
 
-    <rect x="686" y="60" width="202" height="94" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
-    <text x="704" y="86" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1" class="font-mono">CONTRIBUTIONS</text>
-    <text x="704" y="124" fill="#FF2E63" font-size="30" font-weight="800" class="font-sans">{metrics["contributions"]:,}</text>
-    <text x="704" y="143" fill="#64748B" font-size="11" class="font-mono">rolling 12 months</text>
+    <!-- Tile 4: Contributions -->
+    <g transform="translate(896, 64)">
+      <rect width="272" height="110" rx="12" fill="#0D1424" stroke="#1E293B" stroke-width="1.2"/>
+      <rect x="18" y="18" width="32" height="32" rx="8" fill="#230E1A" stroke="#F43F5E" stroke-opacity="0.35"/>
+      <path d="M25 34H29L31.5 28L35 40L37.5 34H43" stroke="#F43F5E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="62" y="38" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">CONTRIBUTIONS</text>
+      <text x="18" y="84" fill="#F43F5E" font-size="34" font-weight="800" class="sans">{metrics["contributions"]:,}</text>
+      <text x="18" y="100" fill="#64748B" font-size="11" class="mono">rolling 12-month window</text>
+    </g>
 
-    <text x="32" y="184" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1" class="font-mono">PRIMARY LANGUAGES DISTRIBUTION</text>
-    <g clip-path="url(#langBarClip)">
+    <!-- Language Spectrum -->
+    <text x="32" y="204" fill="#94A3B8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">PRIMARY REPOSITORY LANGUAGES</text>
+    <g clip-path="url(#langClip)">
 {bar_markup}
     </g>
 
 {legend_markup}
   </g>
-  <rect x="1" y="1" width="918" height="248" rx="16" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="286" rx="16" stroke="#1E293B" stroke-width="1.2"/>
 </svg>
 """
 
@@ -269,7 +296,7 @@ def fetch_recent_activity(limit: int = 5) -> list[str]:
             break
 
     if not lines:
-        lines.append("- ⚡ Actively building open-source security & web automation tools at **S4Tech**.")
+        lines.append("- ⚡ Building full-stack React/TypeScript web apps & open-source security tools at **S4Tech**.")
     return lines
 
 
@@ -297,7 +324,7 @@ def main() -> None:
     STATS_SVG_PATH.write_text(render_stats_svg(metrics), encoding="utf-8")
     activity_lines = fetch_recent_activity(limit=5)
     update_readme_activity(activity_lines)
-    print(f"Updated stats card & activity for {USERNAME}: {metrics}")
+    print(f"Updated 1200px Bento stats card & activity for {USERNAME}: {metrics}")
 
 
 if __name__ == "__main__":
