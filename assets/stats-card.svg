@@ -26,52 +26,44 @@
     <rect width="920" height="250" fill="url(#cardBg)"/>
     <rect width="920" height="3" fill="url(#topAccent)"/>
 
-    <!-- Header Row -->
     <text x="32" y="40" fill="#E6EDF3" font-size="16" font-weight="700" class="font-sans">0-d3y // GitHub Live Intelligence</text>
     <text x="888" y="40" text-anchor="end" fill="#64748B" font-size="11.5" class="font-mono">AUTO-UPDATED DAILY  •  2026-12-28 UTC</text>
 
-    <!-- Metric Cards (4 columns) -->
-    <!-- Card 1: Total Stars -->
     <rect x="32" y="60" width="202" height="94" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
     <text x="50" y="86" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1" class="font-mono">TOTAL STARS</text>
-    <text x="50" y="124" fill="#FBBF24" font-size="30" font-weight="800" class="font-sans">435</text>
+    <text x="50" y="124" fill="#FBBF24" font-size="30" font-weight="800" class="font-sans">446</text>
     <text x="50" y="143" fill="#64748B" font-size="11" class="font-mono">across public repos</text>
 
-    <!-- Card 2: Followers -->
     <rect x="250" y="60" width="202" height="94" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
     <text x="268" y="86" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1" class="font-mono">FOLLOWERS</text>
     <text x="268" y="124" fill="#00F5D4" font-size="30" font-weight="800" class="font-sans">161</text>
-    <text x="268" y="143" fill="#00F5D4" font-size="11" class="font-mono">Top 20 in Yemen</text>
+    <text x="268" y="143" fill="#00F5D4" font-size="11" class="font-mono">Yemen Leaderboard</text>
 
-    <!-- Card 3: Public Repos -->
     <rect x="468" y="60" width="202" height="94" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
     <text x="486" y="86" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1" class="font-mono">PUBLIC REPOS</text>
     <text x="486" y="124" fill="#E6EDF3" font-size="30" font-weight="800" class="font-sans">55</text>
     <text x="486" y="143" fill="#64748B" font-size="11" class="font-mono">75 total forks</text>
 
-    <!-- Card 4: Contributions (365d) -->
     <rect x="686" y="60" width="202" height="94" rx="12" fill="#111827" stroke="#1E293B" stroke-width="1.2"/>
     <text x="704" y="86" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1" class="font-mono">CONTRIBUTIONS</text>
-    <text x="704" y="124" fill="#FF2E63" font-size="30" font-weight="800" class="font-sans">4</text>
+    <text x="704" y="124" fill="#FF2E63" font-size="30" font-weight="800" class="font-sans">5</text>
     <text x="704" y="143" fill="#64748B" font-size="11" class="font-mono">rolling 12 months</text>
 
-    <!-- Languages Bar -->
     <text x="32" y="184" fill="#94A3B8" font-size="11.5" font-weight="600" letter-spacing="1" class="font-mono">PRIMARY LANGUAGES DISTRIBUTION</text>
     <g clip-path="url(#langBarClip)">
-      <rect x="32" y="196" width="698" height="10" fill="#3572A5"/>
-      <rect x="730" y="196" width="113" height="10" fill="#89E051"/>
-      <rect x="843" y="196" width="45" height="10" fill="#4F5D95"/>
+      <rect x="32.0" y="196" width="706.2" height="10" fill="#3572A5"/>
+      <rect x="738.2" y="196" width="107.0" height="10" fill="#89E051"/>
+      <rect x="845.2" y="196" width="42.8" height="10" fill="#4F5D95"/>
     </g>
 
-    <!-- Legend -->
     <circle cx="38" cy="226" r="4.5" fill="#3572A5"/>
-    <text x="49" y="230" fill="#E6EDF3" font-size="12" class="font-mono">Python 81.6%</text>
+    <text x="49" y="230" fill="#E6EDF3" font-size="12" class="font-mono">Python 82.5%</text>
 
-    <circle cx="178" cy="226" r="4.5" fill="#89E051"/>
-    <text x="189" y="230" fill="#E6EDF3" font-size="12" class="font-mono">Shell 13.2%</text>
+    <circle cx="193" cy="226" r="4.5" fill="#89E051"/>
+    <text x="204" y="230" fill="#E6EDF3" font-size="12" class="font-mono">Shell 12.5%</text>
 
-    <circle cx="312" cy="226" r="4.5" fill="#4F5D95"/>
-    <text x="323" y="230" fill="#E6EDF3" font-size="12" class="font-mono">PHP 5.2%</text>
+    <circle cx="348" cy="226" r="4.5" fill="#4F5D95"/>
+    <text x="359" y="230" fill="#E6EDF3" font-size="12" class="font-mono">PHP 5.0%</text>
   </g>
   <rect x="1" y="1" width="918" height="248" rx="16" stroke="#1E293B" stroke-width="1.5"/>
 </svg>
