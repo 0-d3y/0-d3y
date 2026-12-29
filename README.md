@@ -73,7 +73,7 @@
 
 ### About
 
-**Eng:SaMi** — Full-Stack Web Engineer, Vulnerability Researcher, and Cybersecurity Specialist at **S4Tech** in Yemen. Building modern TypeScript &amp; React applications, digital forensics workstations, **CVE &amp; PoC security research**, Web AppSec auditing, penetration testing, and OSINT automation since **2016**.
+**Eng:SaMi** — Full-Stack Web Engineer, Vulnerability Researcher, and Cybersecurity Specialist at **S4Tech** in Yemen. Building modern TypeScript &amp; React applications, digital forensics workstations, CVE &amp; Proof-of-Concept (PoC) security research, web application security auditing, and OSINT automation since **2016**.
 
 <table>
   <tr>
@@ -82,14 +82,14 @@
       <sub>Designing fast, type-safe interfaces and backend APIs with React, TypeScript, Next.js, Node.js, and Tailwind CSS.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>CVE Research, PoCs &amp; Web AppSec</strong><br/>
-      <sub>Vulnerability research, CVE analysis &amp; proof-of-concept validation, web application penetration testing, OWASP auditing, and digital forensics.</sub>
+      <strong>Vulnerability Research, CVE &amp; AppSec</strong><br/>
+      <sub>CVE analysis, Proof-of-Concept (PoC) research, web application security auditing, digital forensics, and packet inspection with Burp Suite, Wireshark, and Scapy.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>Automation &amp; OSINT Tooling</strong><br/>
-      <sub>Developing CLI security scanners, packet analyzers, Telegram intelligence bots, and developer utilities in Python, Go, and Shell.</sub>
+      <sub>Developing CLI security scanners, Telegram intelligence bots, and developer utilities in Python, Go, and Shell.</sub>
     </td>
     <td width="50%" valign="top">
       <strong>Open Source &amp; Community</strong><br/>
@@ -154,7 +154,7 @@
 | :--- | :--- |
 | **Frontend** | `React` · `TypeScript` · `Next.js` · `JavaScript` · `Tailwind CSS` · `HTML5` · `CSS3` |
 | **Backend &amp; Scripting** | `Node.js` · `Python` · `Go` · `PHP` · `Bash` · `REST & GraphQL` |
-| **Security &amp; Forensics** | `Burp Suite` · `Kali Linux` · `Wireshark` · `Scapy` · `Metasploit` · `Shodan` · `Maltego` · `OWASP` |
+| **Security, CVE &amp; Forensics** | `Burp Suite` · `Kali Linux` · `Wireshark` · `Scapy` · `Metasploit` · `OWASP` · `CVE / PoC Research` · `Web AppSec` · `OSINT` |
 | **DevOps &amp; Design** | `Linux` · `Docker` · `Git` · `GitHub Actions` · `VS Code` · `Figma` |
 
 <p align="center">
