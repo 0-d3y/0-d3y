@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-Unslopped Graphite 830px GitHub Overview & Yemen Standing Generator for 0-d3y (S4Tech).
+Executive 860px GitHub Overview & Yemen Standing Generator for 0-d3y (S4Tech).
 Fetches live GitHub metrics + live Yemen leaderboard standing from
 gayanvoice/top-github-users and generates:
-  - assets/stats-card.svg     (830x168)
-  - assets/yemen-rankings.svg (830x152)
+  - assets/yemen-rankings.svg (860x186)
+  - assets/stats-card.svg     (860x168)
 Zero external dependencies (Python 3 standard library only).
 """
 
@@ -26,8 +26,17 @@ ROOT = Path(__file__).resolve().parent.parent
 STATS_SVG_PATH = ROOT / "assets" / "stats-card.svg"
 RANKINGS_SVG_PATH = ROOT / "assets" / "yemen-rankings.svg"
 
-# Restrained neutral-step palette: leading language carries emerald accent, rest sit in graphite steps
-STEP_COLORS = ["#4CC38A", "#A1A1A6", "#6E6E76", "#4A4A52", "#323238"]
+LANG_COLORS = {
+    "Python": "#4CC38A",
+    "TypeScript": "#58A6FF",
+    "JavaScript": "#E5A93C",
+    "Shell": "#7DD3FC",
+    "PHP": "#A78BFA",
+    "Go": "#38BDF8",
+    "HTML": "#F97316",
+    "CSS": "#818CF8",
+    "C": "#94A3B8",
+}
 
 
 def http_get_text(url: str, use_token: bool = False) -> str:
@@ -80,9 +89,9 @@ def fetch_metrics() -> dict[str, Any]:
         {
             "name": name,
             "pct": round((count / total_lang_repos) * 100, 1),
-            "color": STEP_COLORS[idx] if idx < len(STEP_COLORS) else "#323238",
+            "color": LANG_COLORS.get(name, "#8B949E"),
         }
-        for idx, (name, count) in enumerate(sorted_langs)
+        for name, count in sorted_langs
     ]
 
     return {
@@ -134,19 +143,100 @@ def fetch_yemen_rankings() -> dict[str, dict[str, Any]]:
     }
 
 
-def render_stats_svg(metrics: dict[str, Any], rankings: dict[str, dict[str, Any]]) -> str:
+def render_yemen_rankings_svg(metrics: dict[str, Any], rankings: dict[str, dict[str, Any]]) -> str:
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     f_data = rankings["followers"]
     total_users = f_data.get("total") or 931
     f_rank = f_data.get("rank") or 20
+    f_score = metrics["followers"] or f_data.get("score") or 161
     top_pct = max(0.1, round((f_rank / max(1, total_users)) * 100, 1))
+    f_bar_w = round(344.0 * max(0.1, min(1.0, 1.0 - ((f_rank - 1) / max(1, total_users)))), 1)
+    years_active = max(1, datetime.datetime.now(datetime.timezone.utc).year - 2016)
 
-    bar_x = 28.0
-    bar_total_w = 774.0
+    return f"""<svg width="860" height="186" viewBox="0 0 860 186" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rBg" x1="0" y1="0" x2="860" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1017"/>
+      <stop offset="100%" stop-color="#111622"/>
+    </linearGradient>
+    <clipPath id="flagClip">
+      <rect x="24" y="20" width="24" height="16" rx="3"/>
+    </clipPath>
+    <clipPath id="rClip">
+      <rect x="0.5" y="0.5" width="859" height="185" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', Helvetica, Arial, sans-serif; }}
+    .mono {{ font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }}
+  </style>
+
+  <g clip-path="url(#rClip)">
+    <rect width="860" height="186" fill="url(#rBg)"/>
+
+    <!-- Yemen Flag Vector -->
+    <g clip-path="url(#flagClip)">
+      <rect x="24" y="20" width="24" height="5.4" fill="#CE1126"/>
+      <rect x="24" y="25.4" width="24" height="5.3" fill="#F8FAFC"/>
+      <rect x="24" y="30.7" width="24" height="5.3" fill="#111827"/>
+    </g>
+    <rect x="24" y="20" width="24" height="16" rx="3" stroke="#334155" stroke-width="0.8"/>
+
+    <!-- Header -->
+    <text x="58" y="33" fill="#F8FAFC" font-size="14.5" font-weight="600" class="sans">Yemen GitHub Standing &amp; Open-Source Impact</text>
+    <text x="836" y="33" text-anchor="end" fill="#64748B" font-size="11.5" class="mono">{total_users:,} tracked developers · synced {today}</text>
+
+    <!-- Primary Hero Tile: Yemen #20 Standing (Wide Left) -->
+    <g transform="translate(24, 52)">
+      <rect width="384" height="104" rx="10" fill="#131926" stroke="#243148" stroke-width="1"/>
+      <text x="18" y="24" fill="#94A3B8" font-size="11.5" font-weight="500" class="sans">Followers rank in Yemen</text>
+      <rect x="282" y="10" width="84" height="20" rx="5" fill="#0B291E" stroke="#4CC38A" stroke-opacity="0.45"/>
+      <text x="324" y="23.5" text-anchor="middle" fill="#6EE7B7" font-size="10.5" font-weight="600" class="mono">Top {top_pct:.1f}%</text>
+
+      <text x="18" y="64" fill="#F8FAFC" font-size="32" font-weight="600" class="mono">#{f_rank}</text>
+      <text x="92" y="64" fill="#64748B" font-size="13" class="mono">/ {total_users:,}</text>
+      <text x="366" y="64" text-anchor="end" fill="#CBD5E1" font-size="12.5" class="sans">{f_score:,} followers</text>
+
+      <rect x="18" y="80" width="348" height="6" rx="3" fill="#1E293B"/>
+      <rect x="18" y="80" width="{f_bar_w}" height="6" rx="3" fill="#4CC38A"/>
+    </g>
+
+    <!-- Secondary Tile 1: Total Stars -->
+    <g transform="translate(422, 52)">
+      <rect width="198" height="104" rx="10" fill="#131926" stroke="#243148" stroke-width="1"/>
+      <text x="18" y="26" fill="#94A3B8" font-size="11.5" font-weight="500" class="sans">Community stars</text>
+      <text x="18" y="64" fill="#F8FAFC" font-size="28" font-weight="600" class="mono">{metrics["stars"]:,}</text>
+      <text x="18" y="86" fill="#7DD3FC" font-size="11.5" class="mono">{metrics["forks"]:,} forks · {metrics["public_repos"]} repos</text>
+    </g>
+
+    <!-- Secondary Tile 2: Engineering Track Record -->
+    <g transform="translate(634, 52)">
+      <rect width="202" height="104" rx="10" fill="#131926" stroke="#243148" stroke-width="1"/>
+      <text x="18" y="26" fill="#94A3B8" font-size="11.5" font-weight="500" class="sans">Engineering track</text>
+      <text x="18" y="64" fill="#F8FAFC" font-size="28" font-weight="600" class="mono">{years_active}+ yrs</text>
+      <text x="18" y="86" fill="#94A3B8" font-size="11.5" class="sans">Shipping since 2016</text>
+    </g>
+
+    <!-- Bottom Attribution -->
+    <text x="24" y="174" fill="#64748B" font-size="11" class="sans">Verified via gayanvoice/top-github-users (Yemen Followers Leaderboard)</text>
+    <text x="836" y="174" text-anchor="end" fill="#64748B" font-size="11" class="mono">Auto-synced daily</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="859" height="185" rx="12" stroke="#243047" stroke-width="1"/>
+</svg>
+"""
+
+
+def render_stats_svg(metrics: dict[str, Any], rankings: dict[str, dict[str, Any]]) -> str:
+    today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+    f_rank = rankings["followers"].get("rank") or 20
+    bar_x = 24.0
+    bar_total_w = 812.0
     bar_rects: list[str] = []
     legend_items: list[str] = []
 
-    langs = metrics["languages"] or [{"name": "Python", "pct": 100.0, "color": STEP_COLORS[0]}]
+    langs = metrics["languages"] or [{"name": "Python", "pct": 100.0, "color": "#4CC38A"}]
     cursor_x = bar_x
     for idx, lang in enumerate(langs):
         if idx == len(langs) - 1:
@@ -154,28 +244,32 @@ def render_stats_svg(metrics: dict[str, Any], rankings: dict[str, dict[str, Any]
         else:
             width = round(bar_total_w * (lang["pct"] / 100.0), 1)
         bar_rects.append(
-            f'      <rect x="{cursor_x:.1f}" y="116" width="{width:.1f}" height="6" fill="{lang["color"]}"/>'
+            f'      <rect x="{cursor_x:.1f}" y="116" width="{width:.1f}" height="8" fill="{lang["color"]}"/>'
         )
         cursor_x += width
 
-        lx = 28 + idx * 148
+        lx = 24 + idx * 156
         safe_name = html.escape(lang["name"])
         legend_items.append(
-            f'    <circle cx="{lx + 4}" cy="142" r="3.5" fill="{lang["color"]}"/>\n'
-            f'    <text x="{lx + 14}" y="146" fill="#D4D4D8" font-size="12" class="sans">'
-            f'{safe_name} <tspan fill="#85858B" class="mono">{lang["pct"]:.1f}%</tspan></text>'
+            f'    <circle cx="{lx + 5}" cy="144" r="4" fill="{lang["color"]}"/>\n'
+            f'    <text x="{lx + 15}" y="148" fill="#CBD5E1" font-size="12" class="sans">'
+            f'{safe_name} <tspan fill="#64748B" class="mono">{lang["pct"]:.1f}%</tspan></text>'
         )
 
     bar_markup = "\n".join(bar_rects)
     legend_markup = "\n".join(legend_items)
 
-    return f"""<svg width="830" height="168" viewBox="0 0 830 168" fill="none" xmlns="http://www.w3.org/2000/svg">
+    return f"""<svg width="860" height="168" viewBox="0 0 860 168" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    <linearGradient id="oBg" x1="0" y1="0" x2="860" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1017"/>
+      <stop offset="100%" stop-color="#111622"/>
+    </linearGradient>
     <clipPath id="langBar">
-      <rect x="28" y="116" width="774" height="6" rx="3"/>
+      <rect x="24" y="116" width="812" height="8" rx="4"/>
     </clipPath>
-    <clipPath id="sClip">
-      <rect x="0.5" y="0.5" width="829" height="167" rx="12"/>
+    <clipPath id="oClip">
+      <rect x="0.5" y="0.5" width="859" height="167" rx="12"/>
     </clipPath>
   </defs>
 
@@ -184,33 +278,33 @@ def render_stats_svg(metrics: dict[str, Any], rankings: dict[str, dict[str, Any]
     .mono {{ font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }}
   </style>
 
-  <g clip-path="url(#sClip)">
-    <rect width="830" height="168" fill="#111112"/>
+  <g clip-path="url(#oClip)">
+    <rect width="860" height="168" fill="url(#oBg)"/>
 
     <!-- Column 1: Stars -->
-    <text x="28" y="34" fill="#85858B" font-size="12" font-weight="400" class="sans">Total stars</text>
-    <text x="28" y="66" fill="#EDEDED" font-size="26" font-weight="500" class="mono">{metrics["stars"]:,}</text>
-    <text x="28" y="86" fill="#85858B" font-size="11.5" class="sans">Across public repos</text>
-    <line x1="216" y1="24" x2="216" y2="88" stroke="#232326" stroke-width="1"/>
+    <text x="24" y="34" fill="#94A3B8" font-size="12" font-weight="500" class="sans">Total stars</text>
+    <text x="24" y="66" fill="#F8FAFC" font-size="26" font-weight="600" class="mono">{metrics["stars"]:,}</text>
+    <text x="24" y="86" fill="#64748B" font-size="11.5" class="sans">Across public repos</text>
+    <line x1="222" y1="22" x2="222" y2="88" stroke="#1E293B" stroke-width="1"/>
 
-    <!-- Column 2: Followers & Yemen Standing -->
-    <text x="236" y="34" fill="#85858B" font-size="12" font-weight="400" class="sans">Followers</text>
-    <text x="236" y="66" fill="#EDEDED" font-size="26" font-weight="500" class="mono">{metrics["followers"]:,}</text>
-    <text x="236" y="86" fill="#4CC38A" font-size="11.5" font-weight="500" class="mono">#{f_rank} in Yemen · Top {top_pct:.1f}%</text>
-    <line x1="444" y1="24" x2="444" y2="88" stroke="#232326" stroke-width="1"/>
+    <!-- Column 2: Followers -->
+    <text x="244" y="34" fill="#94A3B8" font-size="12" font-weight="500" class="sans">Followers</text>
+    <text x="244" y="66" fill="#F8FAFC" font-size="26" font-weight="600" class="mono">{metrics["followers"]:,}</text>
+    <text x="244" y="86" fill="#4CC38A" font-size="11.5" font-weight="500" class="mono">#{f_rank} in Yemen</text>
+    <line x1="432" y1="22" x2="432" y2="88" stroke="#1E293B" stroke-width="1"/>
 
     <!-- Column 3: Public Repos -->
-    <text x="464" y="34" fill="#85858B" font-size="12" font-weight="400" class="sans">Public repositories</text>
-    <text x="464" y="66" fill="#EDEDED" font-size="26" font-weight="500" class="mono">{metrics["public_repos"]:,}</text>
-    <text x="464" y="86" fill="#85858B" font-size="11.5" class="sans">Tools and libraries</text>
-    <line x1="636" y1="24" x2="636" y2="88" stroke="#232326" stroke-width="1"/>
+    <text x="454" y="34" fill="#94A3B8" font-size="12" font-weight="500" class="sans">Public repositories</text>
+    <text x="454" y="66" fill="#F8FAFC" font-size="26" font-weight="600" class="mono">{metrics["public_repos"]:,}</text>
+    <text x="454" y="86" fill="#64748B" font-size="11.5" class="sans">Open-source tools</text>
+    <line x1="644" y1="22" x2="644" y2="88" stroke="#1E293B" stroke-width="1"/>
 
     <!-- Column 4: Forks -->
-    <text x="656" y="34" fill="#85858B" font-size="12" font-weight="400" class="sans">Total forks</text>
-    <text x="656" y="66" fill="#EDEDED" font-size="26" font-weight="500" class="mono">{metrics["forks"]:,}</text>
-    <text x="656" y="86" fill="#85858B" font-size="11.5" class="mono">Synced {today}</text>
+    <text x="666" y="34" fill="#94A3B8" font-size="12" font-weight="500" class="sans">Total forks</text>
+    <text x="666" y="66" fill="#F8FAFC" font-size="26" font-weight="600" class="mono">{metrics["forks"]:,}</text>
+    <text x="666" y="86" fill="#64748B" font-size="11.5" class="mono">Updated {today}</text>
 
-    <line x1="28" y1="102" x2="802" y2="102" stroke="#232326" stroke-width="1"/>
+    <line x1="24" y1="100" x2="836" y2="100" stroke="#1E293B" stroke-width="1"/>
 
     <g clip-path="url(#langBar)">
 {bar_markup}
@@ -218,60 +312,7 @@ def render_stats_svg(metrics: dict[str, Any], rankings: dict[str, dict[str, Any]
 
 {legend_markup}
   </g>
-  <rect x="0.5" y="0.5" width="829" height="167" rx="12" stroke="#27272A" stroke-width="1"/>
-</svg>
-"""
-
-
-def render_yemen_rankings_svg(rankings: dict[str, dict[str, Any]], followers_live: int) -> str:
-    today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
-    f_data = rankings["followers"]
-    total_users = f_data.get("total") or 931
-    f_rank = f_data.get("rank") or 20
-    f_score = followers_live or f_data.get("score") or 161
-    top_pct = max(0.1, round((f_rank / max(1, total_users)) * 100, 1))
-    bar_w = round(774.0 * max(0.08, min(1.0, 1.0 - ((f_rank - 1) / max(1, total_users)))), 1)
-
-    return f"""<svg width="830" height="140" viewBox="0 0 830 140" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <clipPath id="flagClip">
-      <rect x="28" y="24" width="21" height="14" rx="2"/>
-    </clipPath>
-    <clipPath id="yClip">
-      <rect x="0.5" y="0.5" width="829" height="139" rx="12"/>
-    </clipPath>
-  </defs>
-
-  <style>
-    .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', Helvetica, Arial, sans-serif; }}
-    .mono {{ font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }}
-  </style>
-
-  <g clip-path="url(#yClip)">
-    <rect width="830" height="140" fill="#111112"/>
-
-    <g clip-path="url(#flagClip)">
-      <rect x="28" y="24" width="21" height="4.7" fill="#CE1126"/>
-      <rect x="28" y="28.7" width="21" height="4.7" fill="#EDEDED"/>
-      <rect x="28" y="33.4" width="21" height="4.6" fill="#18181B"/>
-    </g>
-    <rect x="28" y="24" width="21" height="14" rx="2" stroke="#3F3F46" stroke-width="0.75"/>
-
-    <text x="58" y="35.5" fill="#EDEDED" font-size="14" font-weight="500" class="sans">Yemen GitHub standing</text>
-    <text x="802" y="35.5" text-anchor="end" fill="#85858B" font-size="11.5" class="mono">{total_users:,} tracked developers · synced {today}</text>
-
-    <text x="28" y="78" fill="#EDEDED" font-size="28" font-weight="500" class="mono">#{f_rank}</text>
-    <text x="92" y="78" fill="#85858B" font-size="13" class="mono">/ {total_users:,}</text>
-    <text x="166" y="78" fill="#A1A1A6" font-size="13" class="sans">{f_score:,} followers</text>
-    <text x="802" y="78" text-anchor="end" fill="#4CC38A" font-size="12.5" font-weight="500" class="mono">Top {top_pct:.1f}% in Yemen</text>
-
-    <rect x="28" y="96" width="774" height="5" rx="2.5" fill="#232326"/>
-    <rect x="28" y="96" width="{bar_w}" height="5" rx="2.5" fill="#4CC38A"/>
-
-    <text x="28" y="122" fill="#85858B" font-size="11" class="sans">Verified via gayanvoice/top-github-users</text>
-    <text x="802" y="122" text-anchor="end" fill="#85858B" font-size="11" class="mono">Updated daily</text>
-  </g>
-  <rect x="0.5" y="0.5" width="829" height="139" rx="12" stroke="#27272A" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="859" height="167" rx="12" stroke="#243047" stroke-width="1"/>
 </svg>
 """
 
@@ -282,10 +323,10 @@ def main() -> None:
     STATS_SVG_PATH.parent.mkdir(parents=True, exist_ok=True)
     STATS_SVG_PATH.write_text(render_stats_svg(metrics, rankings), encoding="utf-8")
     RANKINGS_SVG_PATH.write_text(
-        render_yemen_rankings_svg(rankings, followers_live=metrics["followers"]),
+        render_yemen_rankings_svg(metrics, rankings),
         encoding="utf-8",
     )
-    print(f"Updated unslopped 830px cards for {USERNAME}: metrics={metrics}, rankings={rankings}")
+    print(f"Updated executive 860px cards for {USERNAME}: metrics={metrics}, rankings={rankings}")
 
 
 if __name__ == "__main__":

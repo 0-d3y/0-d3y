@@ -1,0 +1,65 @@
+<svg width="860" height="148" viewBox="0 0 860 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="860" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E121B"/>
+      <stop offset="100%" stop-color="#121826"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0.5" y="0.5" width="859" height="147" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect width="860" height="148" fill="url(#fBg)"/>
+    <!-- Crisp vertical emerald accent rail -->
+    <rect x="0" y="0" width="4" height="148" fill="#4CC38A"/>
+
+    <!-- Left Content -->
+    <g transform="translate(28, 22)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="124" height="22" rx="6" fill="#0D261C" stroke="#4CC38A" stroke-opacity="0.4"/>
+      <circle cx="12" cy="11" r="3" fill="#4CC38A"/>
+      <text x="22" y="14.8" fill="#6EE7B7" font-size="10.5" font-weight="600" class="mono">Flagship Release</text>
+      <text x="136" y="15" fill="#94A3B8" font-size="11.5" class="mono">v4.1.0 · Windows x64 · 100% Local</text>
+
+      <!-- Title & Description -->
+      <text x="0" y="54" fill="#F8FAFC" font-size="22" font-weight="600" letter-spacing="-0.3" class="sans">S4Tech Forensics Workstation</text>
+      <text x="0" y="77" fill="#CBD5E1" font-size="13" class="sans">
+        8-layer Forensic Lab, ELA &amp; clone detection, GPS spoofing audit, and signed PDF dossiers
+      </text>
+
+      <!-- Feature Tags -->
+      <g transform="translate(0, 92)">
+        <rect x="0" y="0" width="96" height="22" rx="5" fill="#171E2E" stroke="#26334B" stroke-width="1"/>
+        <text x="48" y="14.5" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">ELA &amp; Ghost</text>
+
+        <rect x="104" y="0" width="114" height="22" rx="5" fill="#171E2E" stroke="#26334B" stroke-width="1"/>
+        <text x="161" y="14.5" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">Clone &amp; Noise</text>
+
+        <rect x="226" y="0" width="118" height="22" rx="5" fill="#171E2E" stroke="#26334B" stroke-width="1"/>
+        <text x="285" y="14.5" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">GPS &amp; Spoofing</text>
+
+        <rect x="352" y="0" width="106" height="22" rx="5" fill="#171E2E" stroke="#26334B" stroke-width="1"/>
+        <text x="405" y="14.5" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">HEIC &amp; RAW</text>
+
+        <rect x="466" y="0" width="116" height="22" rx="5" fill="#171E2E" stroke="#26334B" stroke-width="1"/>
+        <text x="524" y="14.5" text-anchor="middle" fill="#CBD5E1" font-size="10.5" class="mono">PDF Dossiers</text>
+      </g>
+    </g>
+
+    <!-- Right Action Visual Box -->
+    <g transform="translate(668, 34)">
+      <rect width="164" height="80" rx="9" fill="#161D2C" stroke="#2A3954" stroke-width="1"/>
+      <text x="82" y="28" text-anchor="middle" fill="#F8FAFC" font-size="13" font-weight="600" class="sans">Download Setup</text>
+      <text x="82" y="47" text-anchor="middle" fill="#4CC38A" font-size="11.5" font-weight="500" class="mono">Win x64 · 36.75 MB</text>
+      <text x="82" y="66" text-anchor="middle" fill="#7DD3FC" font-size="10.5" class="mono">0-d3y/S4Tech-Forensics →</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="859" height="147" rx="12" stroke="#243047" stroke-width="1"/>
+</svg>

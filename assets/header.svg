@@ -1,7 +1,25 @@
-<svg width="830" height="196" viewBox="0 0 830 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="860" height="236" viewBox="0 0 860 236" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="829" height="195" rx="12"/>
+    <linearGradient id="surfaceGrad" x1="0" y1="0" x2="860" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1017"/>
+      <stop offset="55%" stop-color="#111520"/>
+      <stop offset="100%" stop-color="#0D111A"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="588" y1="24" x2="836" y2="212" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151A26"/>
+      <stop offset="100%" stop-color="#10141E"/>
+    </linearGradient>
+    <linearGradient id="topHairline" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4CC38A" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#4CC38A" stop-opacity="0.75"/>
+      <stop offset="68%" stop-color="#58A6FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="engGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.85" fill="#94A3B8" fill-opacity="0.13"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect x="0.5" y="0.5" width="859" height="235" rx="14"/>
     </clipPath>
   </defs>
 
@@ -10,64 +28,84 @@
     .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
   </style>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Solid graphite surface (no hue gradients, no radial blobs) -->
-    <rect width="830" height="196" fill="#111112"/>
+  <g clip-path="url(#heroClip)">
+    <!-- Base obsidian-slate canvas + subtle precision dot matrix -->
+    <rect width="860" height="236" fill="url(#surfaceGrad)"/>
+    <rect width="860" height="236" fill="url(#engGrid)"/>
+    <rect width="860" height="1.5" fill="url(#topHairline)"/>
 
-    <!-- Subtle optical registration corner ticks (signature detail) -->
-    <path d="M16 24V16H24" stroke="#3F3F46" stroke-width="1"/>
-    <path d="M814 24V16H806" stroke="#3F3F46" stroke-width="1"/>
-    <path d="M16 172V180H24" stroke="#3F3F46" stroke-width="1"/>
-    <path d="M814 172V180H806" stroke="#3F3F46" stroke-width="1"/>
+    <!-- Subtle architectural registration brackets -->
+    <path d="M14 24V14H24" stroke="#334155" stroke-width="1"/>
+    <path d="M846 24V14H836" stroke="#334155" stroke-width="1"/>
+    <path d="M14 212V222H24" stroke="#334155" stroke-width="1"/>
+    <path d="M846 212V222H836" stroke="#334155" stroke-width="1"/>
 
-    <!-- Vertical hairline divider separating identity from telemetry -->
-    <line x1="544" y1="24" x2="544" y2="172" stroke="#232326" stroke-width="1"/>
+    <!-- LEFT: Brand Identity & Positioning -->
+    <g transform="translate(36, 28)">
+      <!-- S4Tech Emblem Badge -->
+      <rect x="0" y="0" width="38" height="38" rx="9" fill="#151B28" stroke="#28354D" stroke-width="1"/>
+      <path d="M19 7.5L28.5 11.8V18.4C28.5 23.6 24.4 27.6 19 29.2C13.6 27.6 9.5 23.6 9.5 18.4V11.8L19 7.5Z" fill="#4CC38A" fill-opacity="0.12" stroke="#4CC38A" stroke-width="1.3"/>
+      <text x="19" y="21.5" text-anchor="middle" fill="#F8FAFC" font-size="9.5" font-weight="700" class="mono">S4</text>
 
-    <!-- Left: Identity Block (4px grid) -->
-    <g transform="translate(36, 32)">
-      <!-- Quiet eyebrow metadata -->
-      <circle cx="4" cy="6" r="3" fill="#4CC38A"/>
-      <text x="16" y="10" fill="#85858B" font-size="12" font-weight="400" class="mono">S4Tech · Yemen · since 2016</text>
+      <!-- Studio Eyebrow + Live Status -->
+      <circle cx="52" cy="14" r="3.2" fill="#4CC38A"/>
+      <text x="63" y="18" fill="#E2E8F0" font-size="12" font-weight="500" class="mono">S4Tech Studio</text>
+      <text x="165" y="18" fill="#64748B" font-size="12" class="mono">· Yemen · Est. 2016</text>
+      <text x="52" y="34" fill="#94A3B8" font-size="11.5" class="sans">Digital Forensics, AppSec &amp; Web Engineering</text>
 
-      <!-- Name & handle -->
-      <text x="0" y="64" fill="#EDEDED" font-size="36" font-weight="600" letter-spacing="-0.6" class="sans">SaMi</text>
-      <rect x="104" y="38" width="76" height="26" rx="6" fill="#19191B" stroke="#2A2A2E" stroke-width="1"/>
-      <text x="142" y="55.5" text-anchor="middle" fill="#A1A1A6" font-size="13" font-weight="500" class="mono">@0-d3y</text>
+      <!-- Name & Handle -->
+      <text x="0" y="96" fill="#F8FAFC" font-size="40" font-weight="600" letter-spacing="-0.8" class="sans">SaMi</text>
+      <rect x="112" y="67" width="82" height="29" rx="7" fill="#151C2B" stroke="#2A3954" stroke-width="1"/>
+      <text x="153" y="86" text-anchor="middle" fill="#7DD3FC" font-size="13.5" font-weight="500" class="mono">@0-d3y</text>
 
-      <!-- Plain positioning sentence -->
-      <text x="0" y="96" fill="#A1A1A6" font-size="14" font-weight="400" class="sans">Full-stack web engineer and cybersecurity specialist</text>
+      <!-- Executive Bio Line -->
+      <text x="0" y="128" fill="#CBD5E1" font-size="14.5" font-weight="400" class="sans">
+        Full-Stack Web Engineer (React &amp; TypeScript) &amp; Cybersecurity Specialist
+      </text>
 
-      <!-- Quiet neutral domain tags -->
-      <g transform="translate(0, 114)">
-        <rect x="0" y="0" width="144" height="24" rx="6" fill="#19191B" stroke="#27272A" stroke-width="1"/>
-        <text x="72" y="16" text-anchor="middle" fill="#D4D4D8" font-size="11.5" font-weight="400" class="mono">React · TypeScript</text>
+      <!-- Structured Domain Chips (3 aligned chips with semantic status dots) -->
+      <g transform="translate(0, 148)">
+        <rect x="0" y="0" width="166" height="28" rx="7" fill="#131926" stroke="#233047" stroke-width="1"/>
+        <circle cx="13" cy="14" r="3" fill="#58A6FF"/>
+        <text x="23" y="18" fill="#E2E8F0" font-size="11" font-weight="500" class="mono">React · TS · Next</text>
 
-        <rect x="152" y="0" width="148" height="24" rx="6" fill="#19191B" stroke="#27272A" stroke-width="1"/>
-        <text x="226" y="16" text-anchor="middle" fill="#D4D4D8" font-size="11.5" font-weight="400" class="mono">Forensics · AppSec</text>
+        <rect x="176" y="0" width="166" height="28" rx="7" fill="#131926" stroke="#233047" stroke-width="1"/>
+        <circle cx="189" cy="14" r="3" fill="#4CC38A"/>
+        <text x="199" y="18" fill="#E2E8F0" font-size="11" font-weight="500" class="mono">Forensics · AppSec</text>
 
-        <rect x="308" y="0" width="136" height="24" rx="6" fill="#19191B" stroke="#27272A" stroke-width="1"/>
-        <text x="376" y="16" text-anchor="middle" fill="#D4D4D8" font-size="11.5" font-weight="400" class="mono">Python · OSINT</text>
+        <rect x="352" y="0" width="174" height="28" rx="7" fill="#131926" stroke="#233047" stroke-width="1"/>
+        <circle cx="365" cy="14" r="3" fill="#E5A93C"/>
+        <text x="375" y="18" fill="#E2E8F0" font-size="11" font-weight="500" class="mono">Python · Go · OSINT</text>
       </g>
     </g>
 
-    <!-- Right: Quiet Specification Readout -->
-    <g transform="translate(572, 32)">
-      <text x="0" y="10" fill="#85858B" font-size="12" font-weight="500" class="sans">Profile summary</text>
-      <line x1="0" y1="22" x2="222" y2="22" stroke="#232326" stroke-width="1"/>
+    <!-- RIGHT: Executive Telemetry Card -->
+    <g transform="translate(588, 24)">
+      <rect width="236" height="188" rx="11" fill="url(#panelGrad)" stroke="#243047" stroke-width="1"/>
 
-      <text x="0" y="48" fill="#85858B" font-size="12" class="sans">Studio</text>
-      <text x="222" y="48" text-anchor="end" fill="#EDEDED" font-size="12.5" font-weight="500" class="sans">S4Tech</text>
+      <!-- Header -->
+      <circle cx="18" cy="24" r="3.2" fill="#4CC38A"/>
+      <text x="29" y="28" fill="#E2E8F0" font-size="12" font-weight="500" class="sans">Verified standing</text>
+      <text x="218" y="28" text-anchor="end" fill="#64748B" font-size="10.5" class="mono">Live</text>
+      <line x1="16" y1="42" x2="220" y2="42" stroke="#1E293B" stroke-width="1"/>
 
-      <text x="0" y="76" fill="#85858B" font-size="12" class="sans">Yemen rank</text>
-      <text x="222" y="76" text-anchor="end" fill="#4CC38A" font-size="12.5" font-weight="500" class="mono">#20 · Top 2.1%</text>
+      <!-- Key Metrics -->
+      <text x="16" y="66" fill="#94A3B8" font-size="11.5" class="sans">Yemen Rank</text>
+      <text x="220" y="66" text-anchor="end" fill="#4CC38A" font-size="12.5" font-weight="600" class="mono">#20 · Top 2.1%</text>
 
-      <text x="0" y="104" fill="#85858B" font-size="12" class="sans">Open source</text>
-      <text x="222" y="104" text-anchor="end" fill="#EDEDED" font-size="12" font-weight="500" class="mono">57 repos · 448 ★</text>
+      <text x="16" y="92" fill="#94A3B8" font-size="11.5" class="sans">Total Stars</text>
+      <text x="220" y="92" text-anchor="end" fill="#F8FAFC" font-size="12.5" font-weight="600" class="mono">448 ★</text>
 
-      <line x1="0" y1="120" x2="222" y2="120" stroke="#232326" stroke-width="1"/>
-      <text x="0" y="138" fill="#85858B" font-size="11.5" class="mono">github.com/0-d3y</text>
+      <text x="16" y="118" fill="#94A3B8" font-size="11.5" class="sans">Repositories</text>
+      <text x="220" y="118" text-anchor="end" fill="#7DD3FC" font-size="12.5" font-weight="600" class="mono">57 Public</text>
+
+      <!-- Subtle forensic signal waveform decoration -->
+      <line x1="16" y1="136" x2="220" y2="136" stroke="#1E293B" stroke-width="1"/>
+      <path d="M18 158 L42 158 L50 148 L58 164 L66 152 L74 158 L108 158 L116 144 L124 166 L132 154 L142 158 L178 158 L186 150 L194 161 L202 158 L218 158" stroke="#4CC38A" stroke-opacity="0.65" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="16" y="178" fill="#64748B" font-size="10.5" class="mono">github.com/0-d3y</text>
+      <text x="220" y="178" text-anchor="end" fill="#64748B" font-size="10.5" class="mono">S4Tech</text>
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="829" height="195" rx="12" stroke="#27272A" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="859" height="235" rx="14" stroke="#243047" stroke-width="1"/>
 </svg>
