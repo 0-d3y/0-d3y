@@ -113,6 +113,39 @@
 | [**LibChecker**](https://github.com/0-d3y/LibChecker) | Python dependency manager and pip cache cleaner for Linux and Termux | `Python` · `CLI` | ![Stars](https://img.shields.io/github/stars/0-d3y/LibChecker?style=flat-square&label=&color=131926) |
 | [**IP&#8209;Lookup&#8209;Bot**](https://github.com/0-d3y/IP-Lookup-Bot) | Telegram intelligence bot returning IP geolocation, ASN ownership, and timezone data | `Python` · `Bot` | ![Stars](https://img.shields.io/github/stars/0-d3y/IP-Lookup-Bot?style=flat-square&label=&color=131926) |
 
+<details>
+  <summary><strong>Explore Complete Repository Directory (20+ Indexed Tools &amp; Libraries)</strong></summary>
+
+  <br/>
+
+  #### Digital Forensics &amp; Application Security
+  - [**S4Tech-Forensics**](https://github.com/0-d3y/S4Tech-Forensics) — Standalone Windows x64 digital image forensics workstation (ELA, JPEG Ghost, Copy-Move clone scan, SRM noise, steganography, GPS spoofing audit, signed PDF dossiers)
+  - [**sec-header-auditor**](https://github.com/0-d3y/sec-header-auditor) — Interactive OWASP HTTP Security Headers &amp; Content Security Policy (CSP) auditor built with React &amp; TypeScript
+  - [**Hash-Tools**](https://github.com/0-d3y/Hash-Tools) — Cryptographic hash inspection &amp; verification toolkit for MD5, SHA-1, and SHA-256
+  - [**Encoding-html**](https://github.com/0-d3y/Encoding-html) — CLI utility for encoding and protecting HTML, CSS, and JavaScript assets
+  - [**open-free**](https://github.com/0-d3y/open-free) — Python utility for source code encoding and basic protection workflows
+
+  #### OSINT, Reconnaissance &amp; Networking
+  - [**Packet-Sniffer**](https://github.com/0-d3y/Packet-Sniffer) — Real-time Python network packet analyzer built with Scapy
+  - [**DarkCrawler**](https://github.com/0-d3y/DarkCrawler) — Shell web reconnaissance crawler mapping site structures into HTML reports
+  - [**Rock-Scan**](https://github.com/0-d3y/Rock-Scan) — Lightweight Python reconnaissance tool for inspecting HTTP status codes and web endpoints
+  - [**IP-Lookup-Bot**](https://github.com/0-d3y/IP-Lookup-Bot) — Telegram OSINT bot providing public IP geolocation, ASN ownership, and timezone telemetry
+  - [**ID-INFO-BOT**](https://github.com/0-d3y/ID-INFO-BOT) — Lightweight Python Telegram bot built with Telebot for account metadata retrieval
+  - [**ip_info_ye**](https://github.com/0-d3y/ip_info_ye) — Python library for querying IP geolocation and network ASN records
+  - [**ip-web**](https://github.com/0-d3y/ip-web) — Fast, lightweight Python CLI tool for resolving website IP addresses and network diagnostics
+  - [**Fresh-Proxy**](https://github.com/0-d3y/Fresh-Proxy) — Python utility for collecting and validating public HTTP/HTTPS proxies for testing workflows
+
+  #### AI, Python Libraries &amp; Developer CLI Utilities
+  - [**sami_ai**](https://github.com/0-d3y/sami_ai) — Lightweight Python AI utility library for smart automation and rapid prototyping
+  - [**image_ai**](https://github.com/0-d3y/image_ai) — AI-powered Python image generation utility library
+  - [**LibChecker**](https://github.com/0-d3y/LibChecker) — Python CLI utility for managing dependencies, auditing packages, and cleaning pip caches
+  - [**Auto-Install**](https://github.com/0-d3y/Auto-Install) — Automated Python environment installer and setup utility for Linux &amp; Termux
+  - [**update_tools**](https://github.com/0-d3y/update_tools) — Shell automation script to keep local developer and security toolchains up to date
+  - [**os-info**](https://github.com/0-d3y/os-info) — Python system diagnostics script for extracting OS and hardware telemetry
+  - [**ascii_ye**](https://github.com/0-d3y/ascii_ye) — Lightweight Python ASCII text encoding and transformation library
+
+</details>
+
 <br/>
 
 ### Tech Stack
