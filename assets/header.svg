@@ -1,25 +1,25 @@
-<svg width="860" height="236" viewBox="0 0 860 236" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="860" height="224" viewBox="0 0 860 224" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="surfaceGrad" x1="0" y1="0" x2="860" y2="236" gradientUnits="userSpaceOnUse">
+    <linearGradient id="surfaceGrad" x1="0" y1="0" x2="860" y2="224" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1017"/>
       <stop offset="55%" stop-color="#111520"/>
       <stop offset="100%" stop-color="#0D111A"/>
     </linearGradient>
-    <linearGradient id="panelGrad" x1="588" y1="24" x2="836" y2="212" gradientUnits="userSpaceOnUse">
+    <linearGradient id="panelGrad" x1="596" y1="22" x2="836" y2="202" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#151A26"/>
       <stop offset="100%" stop-color="#10141E"/>
     </linearGradient>
     <linearGradient id="topHairline" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#4CC38A" stop-opacity="0"/>
-      <stop offset="28%" stop-color="#4CC38A" stop-opacity="0.75"/>
-      <stop offset="68%" stop-color="#58A6FF" stop-opacity="0.45"/>
+      <stop offset="28%" stop-color="#4CC38A" stop-opacity="0.72"/>
+      <stop offset="70%" stop-color="#58A6FF" stop-opacity="0.42"/>
       <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
     </linearGradient>
     <pattern id="engGrid" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="0.85" fill="#94A3B8" fill-opacity="0.13"/>
     </pattern>
     <clipPath id="heroClip">
-      <rect x="0.5" y="0.5" width="859" height="235" rx="14"/>
+      <rect x="0.5" y="0.5" width="859" height="223" rx="14"/>
     </clipPath>
   </defs>
 
@@ -29,42 +29,41 @@
   </style>
 
   <g clip-path="url(#heroClip)">
-    <!-- Base obsidian-slate canvas + subtle precision dot matrix -->
-    <rect width="860" height="236" fill="url(#surfaceGrad)"/>
-    <rect width="860" height="236" fill="url(#engGrid)"/>
+    <rect width="860" height="224" fill="url(#surfaceGrad)"/>
+    <rect width="860" height="224" fill="url(#engGrid)"/>
     <rect width="860" height="1.5" fill="url(#topHairline)"/>
 
     <!-- Subtle architectural registration brackets -->
     <path d="M14 24V14H24" stroke="#334155" stroke-width="1"/>
     <path d="M846 24V14H836" stroke="#334155" stroke-width="1"/>
-    <path d="M14 212V222H24" stroke="#334155" stroke-width="1"/>
-    <path d="M846 212V222H836" stroke="#334155" stroke-width="1"/>
+    <path d="M14 200V210H24" stroke="#334155" stroke-width="1"/>
+    <path d="M846 200V210H836" stroke="#334155" stroke-width="1"/>
 
-    <!-- LEFT: Brand Identity & Positioning -->
-    <g transform="translate(36, 28)">
-      <!-- S4Tech Emblem Badge -->
+    <!-- LEFT: Identity & Positioning -->
+    <g transform="translate(36, 26)">
+      <!-- S4Tech Shield Emblem -->
       <rect x="0" y="0" width="38" height="38" rx="9" fill="#151B28" stroke="#28354D" stroke-width="1"/>
       <path d="M19 7.5L28.5 11.8V18.4C28.5 23.6 24.4 27.6 19 29.2C13.6 27.6 9.5 23.6 9.5 18.4V11.8L19 7.5Z" fill="#4CC38A" fill-opacity="0.12" stroke="#4CC38A" stroke-width="1.3"/>
       <text x="19" y="21.5" text-anchor="middle" fill="#F8FAFC" font-size="9.5" font-weight="700" class="mono">S4</text>
 
-      <!-- Studio Eyebrow + Live Status -->
-      <circle cx="52" cy="14" r="3.2" fill="#4CC38A"/>
-      <text x="63" y="18" fill="#E2E8F0" font-size="12" font-weight="500" class="mono">S4Tech Studio</text>
-      <text x="165" y="18" fill="#64748B" font-size="12" class="mono">· Yemen · Est. 2016</text>
-      <text x="52" y="34" fill="#94A3B8" font-size="11.5" class="sans">Digital Forensics, AppSec &amp; Web Engineering</text>
+      <!-- Eyebrow -->
+      <circle cx="52" cy="13" r="3" fill="#4CC38A"/>
+      <text x="62" y="17" fill="#E2E8F0" font-size="12" font-weight="500" class="mono">S4Tech Studio</text>
+      <text x="164" y="17" fill="#64748B" font-size="12" class="mono">· Yemen · Est. 2016</text>
+      <text x="52" y="33" fill="#94A3B8" font-size="11.5" class="sans">Digital Forensics, AppSec &amp; Web Engineering</text>
 
-      <!-- Name & Handle -->
-      <text x="0" y="96" fill="#F8FAFC" font-size="40" font-weight="600" letter-spacing="-0.8" class="sans">SaMi</text>
-      <rect x="112" y="67" width="82" height="29" rx="7" fill="#151C2B" stroke="#2A3954" stroke-width="1"/>
-      <text x="153" y="86" text-anchor="middle" fill="#7DD3FC" font-size="13.5" font-weight="500" class="mono">@0-d3y</text>
+      <!-- Name (Eng:SaMi) & Handle -->
+      <text x="0" y="92" fill="#F8FAFC" font-size="38" font-weight="600" letter-spacing="-0.8" class="sans">Eng:SaMi</text>
+      <rect x="192" y="64" width="80" height="28" rx="7" fill="#151C2B" stroke="#2A3954" stroke-width="1"/>
+      <text x="232" y="82.5" text-anchor="middle" fill="#7DD3FC" font-size="13" font-weight="500" class="mono">@0-d3y</text>
 
-      <!-- Executive Bio Line -->
-      <text x="0" y="128" fill="#CBD5E1" font-size="14.5" font-weight="400" class="sans">
+      <!-- Positioning Line -->
+      <text x="0" y="122" fill="#CBD5E1" font-size="14" font-weight="400" class="sans">
         Full-Stack Web Engineer (React &amp; TypeScript) &amp; Cybersecurity Specialist
       </text>
 
-      <!-- Structured Domain Chips (3 aligned chips with semantic status dots) -->
-      <g transform="translate(0, 148)">
+      <!-- Domain Chips -->
+      <g transform="translate(0, 140)">
         <rect x="0" y="0" width="166" height="28" rx="7" fill="#131926" stroke="#233047" stroke-width="1"/>
         <circle cx="13" cy="14" r="3" fill="#58A6FF"/>
         <text x="23" y="18" fill="#E2E8F0" font-size="11" font-weight="500" class="mono">React · TS · Next</text>
@@ -79,33 +78,30 @@
       </g>
     </g>
 
-    <!-- RIGHT: Executive Telemetry Card -->
-    <g transform="translate(588, 24)">
-      <rect width="236" height="188" rx="11" fill="url(#panelGrad)" stroke="#243047" stroke-width="1"/>
+    <!-- RIGHT: Timeless Studio Identity Card (Zero Stale Hardcoded Numbers) -->
+    <g transform="translate(596, 22)">
+      <rect width="228" height="180" rx="11" fill="url(#panelGrad)" stroke="#243047" stroke-width="1"/>
 
-      <!-- Header -->
-      <circle cx="18" cy="24" r="3.2" fill="#4CC38A"/>
-      <text x="29" y="28" fill="#E2E8F0" font-size="12" font-weight="500" class="sans">Verified standing</text>
-      <text x="218" y="28" text-anchor="end" fill="#64748B" font-size="10.5" class="mono">Live</text>
-      <line x1="16" y1="42" x2="220" y2="42" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="18" cy="23" r="3" fill="#4CC38A"/>
+      <text x="29" y="27" fill="#E2E8F0" font-size="12" font-weight="500" class="sans">Engineer profile</text>
+      <text x="210" y="27" text-anchor="end" fill="#4CC38A" font-size="10.5" class="mono">Active</text>
+      <line x1="16" y1="40" x2="212" y2="40" stroke="#1E293B" stroke-width="1"/>
 
-      <!-- Key Metrics -->
-      <text x="16" y="66" fill="#94A3B8" font-size="11.5" class="sans">Yemen Rank</text>
-      <text x="220" y="66" text-anchor="end" fill="#4CC38A" font-size="12.5" font-weight="600" class="mono">#20 · Top 2.1%</text>
+      <text x="16" y="63" fill="#94A3B8" font-size="11.5" class="sans">Studio</text>
+      <text x="212" y="63" text-anchor="end" fill="#F8FAFC" font-size="12" font-weight="500" class="sans">S4Tech</text>
 
-      <text x="16" y="92" fill="#94A3B8" font-size="11.5" class="sans">Total Stars</text>
-      <text x="220" y="92" text-anchor="end" fill="#F8FAFC" font-size="12.5" font-weight="600" class="mono">448 ★</text>
+      <text x="16" y="88" fill="#94A3B8" font-size="11.5" class="sans">Focus</text>
+      <text x="212" y="88" text-anchor="end" fill="#7DD3FC" font-size="12" font-weight="500" class="mono">Web · Security</text>
 
-      <text x="16" y="118" fill="#94A3B8" font-size="11.5" class="sans">Repositories</text>
-      <text x="220" y="118" text-anchor="end" fill="#7DD3FC" font-size="12.5" font-weight="600" class="mono">57 Public</text>
+      <text x="16" y="113" fill="#94A3B8" font-size="11.5" class="sans">Region</text>
+      <text x="212" y="113" text-anchor="end" fill="#F8FAFC" font-size="12" font-weight="500" class="sans">Yemen</text>
 
-      <!-- Subtle forensic signal waveform decoration -->
-      <line x1="16" y1="136" x2="220" y2="136" stroke="#1E293B" stroke-width="1"/>
-      <path d="M18 158 L42 158 L50 148 L58 164 L66 152 L74 158 L108 158 L116 144 L124 166 L132 154 L142 158 L178 158 L186 150 L194 161 L202 158 L218 158" stroke="#4CC38A" stroke-opacity="0.65" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="16" y="178" fill="#64748B" font-size="10.5" class="mono">github.com/0-d3y</text>
-      <text x="220" y="178" text-anchor="end" fill="#64748B" font-size="10.5" class="mono">S4Tech</text>
+      <line x1="16" y1="129" x2="212" y2="129" stroke="#1E293B" stroke-width="1"/>
+      <path d="M18 150 L40 150 L48 140 L56 156 L64 144 L72 150 L104 150 L112 137 L120 158 L128 146 L138 150 L172 150 L180 142 L188 153 L196 150 L210 150" stroke="#4CC38A" stroke-opacity="0.65" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="16" y="170" fill="#64748B" font-size="10.5" class="mono">github.com/0-d3y</text>
+      <text x="212" y="170" text-anchor="end" fill="#64748B" font-size="10.5" class="mono">Since 2016</text>
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="859" height="235" rx="14" stroke="#243047" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="859" height="223" rx="14" stroke="#243047" stroke-width="1"/>
 </svg>
