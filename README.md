@@ -73,7 +73,7 @@
 
 ### About
 
-**Eng:SaMi** — Full-Stack Web Engineer and Cybersecurity Specialist at **S4Tech** in Yemen. Building modern TypeScript &amp; React software, digital forensics workstations, AppSec tools, and OSINT automation since **2016**.
+**Eng:SaMi** — Full-Stack Web Engineer, Vulnerability Researcher, and Cybersecurity Specialist at **S4Tech** in Yemen. Building modern TypeScript &amp; React applications, digital forensics workstations, **CVE &amp; PoC security research**, Web AppSec auditing, penetration testing, and OSINT automation since **2016**.
 
 <table>
   <tr>
@@ -82,14 +82,14 @@
       <sub>Designing fast, type-safe interfaces and backend APIs with React, TypeScript, Next.js, Node.js, and Tailwind CSS.</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>Digital Forensics &amp; AppSec</strong><br/>
-      <sub>Media authentication, tamper analysis, HTTP header auditing, vulnerability research, and packet inspection with Burp Suite, Wireshark, and Scapy.</sub>
+      <strong>CVE Research, PoCs &amp; Web AppSec</strong><br/>
+      <sub>Vulnerability research, CVE analysis &amp; proof-of-concept validation, web application penetration testing, OWASP auditing, and digital forensics.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <strong>Automation &amp; OSINT Tooling</strong><br/>
-      <sub>Developing CLI security scanners, Telegram intelligence bots, and developer utilities in Python, Go, and Shell.</sub>
+      <sub>Developing CLI security scanners, packet analyzers, Telegram intelligence bots, and developer utilities in Python, Go, and Shell.</sub>
     </td>
     <td width="50%" valign="top">
       <strong>Open Source &amp; Community</strong><br/>
