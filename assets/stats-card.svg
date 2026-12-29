@@ -1,65 +1,61 @@
-<svg width="830" height="164" viewBox="0 0 830 164" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="830" height="168" viewBox="0 0 830 168" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="oBg" x1="0" y1="0" x2="830" y2="164" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0A0E17"/>
-      <stop offset="100%" stop-color="#0F1624"/>
-    </linearGradient>
     <clipPath id="langBar">
-      <rect x="24" y="116" width="782" height="8" rx="4"/>
+      <rect x="28" y="116" width="774" height="6" rx="3"/>
     </clipPath>
-    <clipPath id="oClip">
-      <rect x="0.5" y="0.5" width="829" height="163" rx="12"/>
+    <clipPath id="sClip">
+      <rect x="0.5" y="0.5" width="829" height="167" rx="12"/>
     </clipPath>
   </defs>
 
   <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
   </style>
 
-  <g clip-path="url(#oClip)">
-    <rect width="830" height="164" fill="url(#oBg)"/>
+  <g clip-path="url(#sClip)">
+    <rect width="830" height="168" fill="#111112"/>
 
     <!-- Column 1: Stars -->
-    <text x="24" y="34" fill="#94A3B8" font-size="11.5" font-weight="500" class="sans">Total Stars</text>
-    <text x="24" y="66" fill="#F8FAFC" font-size="26" font-weight="700" class="sans">446</text>
-    <text x="24" y="84" fill="#64748B" font-size="11.5" class="sans">across public repos</text>
-    <line x1="215" y1="22" x2="215" y2="88" stroke="#1E293B" stroke-width="1"/>
+    <text x="28" y="34" fill="#85858B" font-size="12" font-weight="400" class="sans">Total stars</text>
+    <text x="28" y="66" fill="#EDEDED" font-size="26" font-weight="500" class="mono">448</text>
+    <text x="28" y="86" fill="#85858B" font-size="11.5" class="sans">Across public repos</text>
+    <line x1="216" y1="24" x2="216" y2="88" stroke="#232326" stroke-width="1"/>
 
-    <!-- Column 2: Followers -->
-    <text x="235" y="34" fill="#94A3B8" font-size="11.5" font-weight="500" class="sans">Followers</text>
-    <text x="235" y="66" fill="#F8FAFC" font-size="26" font-weight="700" class="sans">161</text>
-    <text x="235" y="84" fill="#10B981" font-size="11.5" class="sans">Top 20 in Yemen</text>
-    <line x1="415" y1="22" x2="415" y2="88" stroke="#1E293B" stroke-width="1"/>
+    <!-- Column 2: Followers & Yemen Standing -->
+    <text x="236" y="34" fill="#85858B" font-size="12" font-weight="400" class="sans">Followers</text>
+    <text x="236" y="66" fill="#EDEDED" font-size="26" font-weight="500" class="mono">161</text>
+    <text x="236" y="86" fill="#4CC38A" font-size="11.5" font-weight="500" class="mono">#20 in Yemen · Top 2.1%</text>
+    <line x1="444" y1="24" x2="444" y2="88" stroke="#232326" stroke-width="1"/>
 
     <!-- Column 3: Public Repos -->
-    <text x="435" y="34" fill="#94A3B8" font-size="11.5" font-weight="500" class="sans">Public Repositories</text>
-    <text x="435" y="66" fill="#F8FAFC" font-size="26" font-weight="700" class="sans">56</text>
-    <text x="435" y="84" fill="#64748B" font-size="11.5" class="sans">open-source tools</text>
-    <line x1="615" y1="22" x2="615" y2="88" stroke="#1E293B" stroke-width="1"/>
+    <text x="464" y="34" fill="#85858B" font-size="12" font-weight="400" class="sans">Public repositories</text>
+    <text x="464" y="66" fill="#EDEDED" font-size="26" font-weight="500" class="mono">57</text>
+    <text x="464" y="86" fill="#85858B" font-size="11.5" class="sans">Tools and libraries</text>
+    <line x1="636" y1="24" x2="636" y2="88" stroke="#232326" stroke-width="1"/>
 
     <!-- Column 4: Forks -->
-    <text x="635" y="34" fill="#94A3B8" font-size="11.5" font-weight="500" class="sans">Total Forks</text>
-    <text x="635" y="66" fill="#F8FAFC" font-size="26" font-weight="700" class="sans">75</text>
-    <text x="635" y="84" fill="#64748B" font-size="11.5" class="mono">updated 2026-12-28</text>
+    <text x="656" y="34" fill="#85858B" font-size="12" font-weight="400" class="sans">Total forks</text>
+    <text x="656" y="66" fill="#EDEDED" font-size="26" font-weight="500" class="mono">75</text>
+    <text x="656" y="86" fill="#85858B" font-size="11.5" class="mono">Synced 2026-12-29</text>
 
-    <line x1="24" y1="100" x2="806" y2="100" stroke="#1E293B" stroke-width="1"/>
+    <line x1="28" y1="102" x2="802" y2="102" stroke="#232326" stroke-width="1"/>
 
     <g clip-path="url(#langBar)">
-    <rect x="24.0" y="116" width="629.5" height="8" fill="#3572A5"/>
-    <rect x="653.5" y="116" width="95.4" height="8" fill="#89E051"/>
-    <rect x="748.9" y="116" width="38.3" height="8" fill="#4F5D95"/>
-    <rect x="787.2" y="116" width="18.8" height="8" fill="#3178C6"/>
+      <rect x="28.0" y="116" width="623.1" height="6" fill="#4CC38A"/>
+      <rect x="651.1" y="116" width="94.4" height="6" fill="#A1A1A6"/>
+      <rect x="745.5" y="116" width="37.9" height="6" fill="#6E6E76"/>
+      <rect x="783.4" y="116" width="18.6" height="6" fill="#4A4A52"/>
     </g>
 
-  <circle cx="29" cy="142" r="4" fill="#3572A5"/>
-  <text x="39" y="146" fill="#CBD5E1" font-size="12" class="sans">Python <tspan fill="#64748B">80.5%</tspan></text>
-  <circle cx="171" cy="142" r="4" fill="#89E051"/>
-  <text x="181" y="146" fill="#CBD5E1" font-size="12" class="sans">Shell <tspan fill="#64748B">12.2%</tspan></text>
-  <circle cx="313" cy="142" r="4" fill="#4F5D95"/>
-  <text x="323" y="146" fill="#CBD5E1" font-size="12" class="sans">PHP <tspan fill="#64748B">4.9%</tspan></text>
-  <circle cx="455" cy="142" r="4" fill="#3178C6"/>
-  <text x="465" y="146" fill="#CBD5E1" font-size="12" class="sans">TypeScript <tspan fill="#64748B">2.4%</tspan></text>
+    <circle cx="32" cy="142" r="3.5" fill="#4CC38A"/>
+    <text x="42" y="146" fill="#D4D4D8" font-size="12" class="sans">Python <tspan fill="#85858B" class="mono">80.5%</tspan></text>
+    <circle cx="180" cy="142" r="3.5" fill="#A1A1A6"/>
+    <text x="190" y="146" fill="#D4D4D8" font-size="12" class="sans">Shell <tspan fill="#85858B" class="mono">12.2%</tspan></text>
+    <circle cx="328" cy="142" r="3.5" fill="#6E6E76"/>
+    <text x="338" y="146" fill="#D4D4D8" font-size="12" class="sans">PHP <tspan fill="#85858B" class="mono">4.9%</tspan></text>
+    <circle cx="476" cy="142" r="3.5" fill="#4A4A52"/>
+    <text x="486" y="146" fill="#D4D4D8" font-size="12" class="sans">TypeScript <tspan fill="#85858B" class="mono">2.4%</tspan></text>
   </g>
-  <rect x="0.5" y="0.5" width="829" height="163" rx="12" stroke="#222E44" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="829" height="167" rx="12" stroke="#27272A" stroke-width="1"/>
 </svg>

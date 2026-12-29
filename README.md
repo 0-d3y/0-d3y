@@ -1,103 +1,74 @@
-<div align="center">
-  <img src="./assets/header.svg" alt="SaMi (@0-d3y) — S4Tech Studio Banner" width="100%" />
-</div>
+<p align="center">
+  <img src="./assets/header.svg" alt="SaMi (@0-d3y) — S4Tech" width="100%" />
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://t.me/ye_7q">Telegram</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://t.me/S4Tech_ye">S4Tech Channel</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://twitter.com/Linux_ye">X</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.instagram.com/ye.rip">Instagram</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.youtube.com/@0.d3y">YouTube</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://S4Tech-ye.blogspot.com">Blog</a>
+</p>
 
-<div align="center">
-  <a href="https://t.me/ye_7q"><img src="https://img.shields.io/badge/Telegram-111827?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram @ye_7q" height="28" /></a>
-  <a href="https://www.instagram.com/ye.rip"><img src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=F43F5E" alt="Instagram @ye.rip" height="28" /></a>
-  <a href="https://twitter.com/Linux_ye"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=F8FAFC" alt="X @Linux_ye" height="28" /></a>
-  <a href="https://www.youtube.com/@0.d3y"><img src="https://img.shields.io/badge/YouTube-111827?style=for-the-badge&logo=youtube&logoColor=EF4444" alt="YouTube @0.d3y" height="28" /></a>
-  <a href="https://S4Tech-ye.blogspot.com"><img src="https://img.shields.io/badge/S4Tech-111827?style=for-the-badge&logo=blogger&logoColor=10B981" alt="S4Tech Blog" height="28" /></a>
-</div>
-
-<br/>
+---
 
 ### About
 
-Building modern web applications and practical cybersecurity tooling at **S4Tech**. Combining full-stack product engineering (**React**, **TypeScript**, **Next.js**, **Node.js**) with offensive &amp; defensive security research, OSINT, and developer automation since **2016**.
+I build web applications, digital forensics workstations, and security tooling at **S4Tech** in Yemen. Since **2016**, my work has focused on combining full-stack TypeScript engineering with practical AppSec, OSINT, and binary analysis.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Full-Stack Web Engineering</strong><br/>
-      <sub>Designing fast, type-safe interfaces and scalable backend APIs with React, TypeScript, Next.js, Node.js, and Tailwind CSS.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Cybersecurity &amp; AppSec</strong><br/>
-      <sub>Web application security, vulnerability assessment, OSINT, and network packet analysis using Burp Suite, Wireshark, and Scapy.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Automation &amp; AI Tooling</strong><br/>
-      <sub>Building CLI security scanners, Telegram intelligence bots, and AI developer utilities in Python, Go, and Bash.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Open Source &amp; Community</strong><br/>
-      <sub>Maintaining 55+ public repositories with 446+ stars — ranked among the Top 20 most followed developers in Yemen.</sub>
-    </td>
-  </tr>
-</table>
+- **Web engineering** — React, TypeScript, Next.js, Node.js, and Tailwind CSS interfaces and APIs
+- **Digital forensics & AppSec** — Media authentication, vulnerability research, HTTP header auditing, and packet inspection
+- **Automation & OSINT** — Python, Go, and Shell utilities for network reconnaissance and intelligence bots
 
-<br/>
+---
 
-### Yemen Rankings
+### Featured work
 
-<div align="center">
-  <img src="./assets/yemen-rankings.svg" alt="0-d3y Live Yemen GitHub Rankings" width="100%" />
-</div>
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**S4Tech&#8209;Forensics**](https://github.com/0-d3y/S4Tech-Forensics) | Standalone Windows digital image forensics workstation with ELA, clone detection, steganography, GPS spoofing audit, and PDF dossiers | `React` · `TypeScript` · `Node.js` |
+| [**sec&#8209;header&#8209;auditor**](https://github.com/0-d3y/sec-header-auditor) | Interactive OWASP HTTP security header and CSP auditor with hardening configurations | `React` · `TypeScript` |
+| [**Packet&#8209;Sniffer**](https://github.com/0-d3y/Packet-Sniffer) | Real-time network packet analyzer built with Scapy for terminal diagnostics | `Python` · `Scapy` |
+| [**DarkCrawler**](https://github.com/0-d3y/DarkCrawler) | Web reconnaissance crawler that maps directory structures into structured HTML reports | `Shell` · `OSINT` |
+| [**sami_ai**](https://github.com/0-d3y/sami_ai) | Lightweight Python library for AI automation and rapid prototyping | `Python` |
+| [**LibChecker**](https://github.com/0-d3y/LibChecker) | Python dependency manager and pip cache cleaner for Linux and Termux | `Python` · `CLI` |
+| [**IP&#8209;Lookup&#8209;Bot**](https://github.com/0-d3y/IP-Lookup-Bot) | Telegram intelligence bot for IP geolocation, ASN ownership, and timezone lookups | `Python` · `Telegram` |
+
+---
+
+### Stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Interface** | `React` · `TypeScript` · `Next.js` · `JavaScript` · `Tailwind CSS` |
+| **Backend & scripting** | `Node.js` · `Python` · `Go` · `PHP` · `Bash` · `REST` · `GraphQL` |
+| **Security & forensics** | `Burp Suite` · `Wireshark` · `Scapy` · `Kali Linux` · `OWASP` · `Shodan` · `Maltego` |
+| **Infrastructure** | `Linux` · `Docker` · `Git` · `GitHub Actions` · `Figma` |
+
+---
+
+### Telemetry
+
+<p align="center">
+  <img src="./assets/stats-card.svg" alt="0-d3y GitHub Telemetry & Yemen Standing" width="100%" />
+</p>
 
 <p align="center">
   <sub>
-    Verify live leaderboards:
-    <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/followers/yemen.md">Yemen Followers (#20)</a> ·
-    <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/yemen.md">Public Contributions</a> ·
-    <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/total_contributions/yemen.md">Total Contributions</a> ·
+    Verified leaderboard: <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/followers/yemen.md">Yemen Followers (#20)</a>
+    &nbsp;&middot;&nbsp;
     <a href="https://committers.top/yemen">Committers.top Yemen</a>
   </sub>
 </p>
 
-<br/>
-
-### Tech Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Frontend** | `React` · `TypeScript` · `Next.js` · `JavaScript` · `Tailwind CSS` · `HTML5` · `CSS3` |
-| **Backend &amp; Scripting** | `Python` · `Node.js` · `Go` · `PHP` · `Bash` · `REST & GraphQL` |
-| **Security &amp; OSINT** | `Burp Suite` · `Kali Linux` · `Wireshark` · `Scapy` · `Metasploit` · `Shodan` · `Maltego` · `OWASP` |
-| **DevOps &amp; Design** | `Linux` · `Docker` · `Git` · `GitHub Actions` · `VS Code` · `Figma` |
+---
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,tailwind,js,nodejs,python,go,bash,php,linux,docker,git,vscode,figma&perline=15&theme=dark" alt="Tech Stack Icons" height="36" />
+  <sub>SaMi (<code>@0-d3y</code>) · S4Tech · Yemen</sub>
 </p>
-
-<br/>
-
-### Selected Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**sec&#8209;header&#8209;auditor**](https://github.com/0-d3y/sec-header-auditor) | Interactive OWASP HTTP security header &amp; CSP auditor with hardening configs. | `React` · `TypeScript` |
-| [**DarkCrawler**](https://github.com/0-d3y/DarkCrawler) | Web reconnaissance crawler mapping site structures with HTML reports. | `Shell` · `OSINT` |
-| [**Packet&#8209;Sniffer**](https://github.com/0-d3y/Packet-Sniffer) | Real-time network packet analyzer built with Scapy for terminal diagnostics. | `Python` · `Scapy` |
-| [**sami_ai**](https://github.com/0-d3y/sami_ai) | Lightweight AI developer library for automation and rapid prototyping. | `Python` · `AI` |
-| [**Hash&#8209;Tools**](https://github.com/0-d3y/Hash-Tools) | Cryptographic hash inspection toolkit supporting MD5, SHA-1, and SHA-256. | `Python` · `Crypto` |
-| [**LibChecker**](https://github.com/0-d3y/LibChecker) | Python dependency manager and pip cache cleaner for Termux and Linux. | `Python` · `CLI` |
-| [**IP&#8209;Lookup&#8209;Bot**](https://github.com/0-d3y/IP-Lookup-Bot) | Telegram bot returning IP geolocation, ASN ownership, and timezone data. | `Python` · `Bot` |
-
-<br/>
-
-### GitHub Overview
-
-<div align="center">
-  <img src="./assets/stats-card.svg" alt="0-d3y GitHub Overview" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>S4Tech · SaMi (<code>@0-d3y</code>) · Telegram <a href="https://t.me/ye_7q">@ye_7q</a> · Instagram <a href="https://www.instagram.com/ye.rip">@ye.rip</a> · Yemen</sub>
-</div>
