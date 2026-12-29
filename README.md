@@ -4,25 +4,6 @@
 
 <br/>
 
-<!-- Live Auto-Updating Profile Telemetry (Refreshes Dynamically on Every Visit) -->
-<div align="center">
-  <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/followers/yemen.md">
-    <img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgayanvoice%2Ftop-github-users%2Fmain%2Fmarkdown%2Ffollowers%2Fyemen.md&search=%3Ctd%3E(%5Cd%2B)%3C%2Ftd%3E%5Cs*%3Ctd%3E%5B%5E%3C%5D*%3Ca%20href%3D%22https%3A%2F%2Fgithub.com%2F0-d3y%22&replace=%23%241%20in%20Yemen&label=Yemen%20Rank&style=for-the-badge&color=4cc38a&labelColor=131926" alt="Live Yemen GitHub Rank" height="28" />
-  </a>
-  <a href="https://github.com/0-d3y?tab=followers">
-    <img src="https://img.shields.io/github/followers/0-d3y?style=for-the-badge&label=Followers&color=58a6ff&labelColor=131926" alt="Live Followers" height="28" />
-  </a>
-  <a href="https://github.com/0-d3y?tab=repositories">
-    <img src="https://img.shields.io/github/stars/0-d3y?affiliations=OWNER&style=for-the-badge&label=Total%20Stars&color=e5a93c&labelColor=131926" alt="Live Total Stars" height="28" />
-  </a>
-  <a href="https://github.com/0-d3y?tab=repositories">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2F0-d3y&query=%24.public_repos&label=Repos&style=for-the-badge&color=94a3b8&labelColor=131926" alt="Live Public Repositories" height="28" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=0-d3y&style=for-the-badge&color=4cc38a&label=Views&labelColor=131926" alt="Live Profile Views" height="28" />
-</div>
-
-<br/>
-
 <!-- Social & Official Channels -->
 <div align="center">
   <a href="https://t.me/ye_7q"><img src="https://img.shields.io/badge/Telegram-@ye__7q-131926?style=for-the-badge&logo=telegram&logoColor=38BDF8" alt="Telegram @ye_7q" height="26" /></a>
@@ -31,6 +12,39 @@
   <a href="https://www.instagram.com/ye.rip"><img src="https://img.shields.io/badge/Instagram-@ye.rip-131926?style=for-the-badge&logo=instagram&logoColor=F43F5E" alt="Instagram @ye.rip" height="26" /></a>
   <a href="https://www.youtube.com/@0.d3y"><img src="https://img.shields.io/badge/YouTube-@0.d3y-131926?style=for-the-badge&logo=youtube&logoColor=EF4444" alt="YouTube @0.d3y" height="26" /></a>
   <a href="https://S4Tech-ye.blogspot.com"><img src="https://img.shields.io/badge/Blog-S4Tech-131926?style=for-the-badge&logo=blogger&logoColor=4CC38A" alt="S4Tech Blog" height="26" /></a>
+</div>
+
+<br/>
+
+### Live Rankings &amp; Leaderboards
+
+<!-- Row 1: All 3 Live Yemen Leaderboards (Auto-Updated Directly from GitHub Rankings) -->
+<div align="center">
+  <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/followers/yemen.md">
+    <img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgayanvoice%2Ftop-github-users%2Fmain%2Fmarkdown%2Ffollowers%2Fyemen.md&search=%3Ctd%3E(%5Cd%2B)%3C%2Ftd%3E%5Cs*%3Ctd%3E%5B%5E%3C%5D*%3Ca%20href%3D%22https%3A%2F%2Fgithub.com%2F0-d3y%22&replace=%23%241%20in%20Yemen&label=Followers%20Rank&style=for-the-badge&color=4cc38a&labelColor=131926" alt="Live Yemen Followers Rank" height="28" />
+  </a>
+  <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/yemen.md">
+    <img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgayanvoice%2Ftop-github-users%2Fmain%2Fmarkdown%2Fpublic_contributions%2Fyemen.md&search=%3Ctd%3E(%5Cd%2B)%3C%2Ftd%3E%5Cs*%3Ctd%3E%5B%5E%3C%5D*%3Ca%20href%3D%22https%3A%2F%2Fgithub.com%2F0-d3y%22&replace=%23%241%20in%20Yemen&label=Public%20Commits%20Rank&style=for-the-badge&color=58a6ff&labelColor=131926" alt="Live Yemen Public Contributions Rank" height="28" />
+  </a>
+  <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/total_contributions/yemen.md">
+    <img src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgayanvoice%2Ftop-github-users%2Fmain%2Fmarkdown%2Ftotal_contributions%2Fyemen.md&search=%3Ctd%3E(%5Cd%2B)%3C%2Ftd%3E%5Cs*%3Ctd%3E%5B%5E%3C%5D*%3Ca%20href%3D%22https%3A%2F%2Fgithub.com%2F0-d3y%22&replace=%23%241%20in%20Yemen&label=Total%20Commits%20Rank&style=for-the-badge&color=818cf8&labelColor=131926" alt="Live Yemen Total Contributions Rank" height="28" />
+  </a>
+</div>
+
+<br/>
+
+<!-- Row 2: Live Stars, Repositories, Followers & Views Telemetry -->
+<div align="center">
+  <a href="https://github.com/0-d3y?tab=repositories">
+    <img src="https://img.shields.io/github/stars/0-d3y?affiliations=OWNER&style=for-the-badge&label=Total%20Stars&color=e5a93c&labelColor=131926" alt="Live Total Stars" height="26" />
+  </a>
+  <a href="https://github.com/0-d3y?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2F0-d3y&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&color=58a6ff&labelColor=131926" alt="Live Public Repositories" height="26" />
+  </a>
+  <a href="https://github.com/0-d3y?tab=followers">
+    <img src="https://img.shields.io/github/followers/0-d3y?style=for-the-badge&label=Followers&color=4cc38a&labelColor=131926" alt="Live Followers" height="26" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=0-d3y&style=for-the-badge&color=94a3b8&label=Profile%20Views&labelColor=131926" alt="Live Profile Views" height="26" />
 </div>
 
 <br/>
@@ -79,7 +93,7 @@
     </td>
     <td width="50%" valign="top">
       <strong>Open Source &amp; Community</strong><br/>
-      <sub>Maintaining open-source security &amp; developer repositories and ranked among the top developers in Yemen.</sub>
+      <sub>Maintaining open-source security &amp; developer repositories and ranked among the Top 20 developers in Yemen.</sub>
     </td>
   </tr>
 </table>
@@ -94,6 +108,7 @@
 | [**sec&#8209;header&#8209;auditor**](https://github.com/0-d3y/sec-header-auditor) | Interactive OWASP HTTP security header and CSP auditor with hardening configurations | `React` · `TS` | ![Stars](https://img.shields.io/github/stars/0-d3y/sec-header-auditor?style=flat-square&label=&color=131926) |
 | [**Packet&#8209;Sniffer**](https://github.com/0-d3y/Packet-Sniffer) | Real-time network packet analyzer built with Scapy for terminal diagnostics | `Python` · `Scapy` | ![Stars](https://img.shields.io/github/stars/0-d3y/Packet-Sniffer?style=flat-square&label=&color=131926) |
 | [**DarkCrawler**](https://github.com/0-d3y/DarkCrawler) | Web reconnaissance crawler mapping site directory structures into structured HTML reports | `Shell` · `OSINT` | ![Stars](https://img.shields.io/github/stars/0-d3y/DarkCrawler?style=flat-square&label=&color=131926) |
+| [**Hash&#8209;Tools**](https://github.com/0-d3y/Hash-Tools) | Cryptographic hash inspection and analysis toolkit supporting MD5, SHA-1, and SHA-256 | `Python` · `Crypto` | ![Stars](https://img.shields.io/github/stars/0-d3y/Hash-Tools?style=flat-square&label=&color=131926) |
 | [**sami_ai**](https://github.com/0-d3y/sami_ai) | Lightweight Python AI utility library for automation and rapid prototyping | `Python` · `AI` | ![Stars](https://img.shields.io/github/stars/0-d3y/sami_ai?style=flat-square&label=&color=131926) |
 | [**LibChecker**](https://github.com/0-d3y/LibChecker) | Python dependency manager and pip cache cleaner for Linux and Termux | `Python` · `CLI` | ![Stars](https://img.shields.io/github/stars/0-d3y/LibChecker?style=flat-square&label=&color=131926) |
 | [**IP&#8209;Lookup&#8209;Bot**](https://github.com/0-d3y/IP-Lookup-Bot) | Telegram intelligence bot returning IP geolocation, ASN ownership, and timezone data | `Python` · `Bot` | ![Stars](https://img.shields.io/github/stars/0-d3y/IP-Lookup-Bot?style=flat-square&label=&color=131926) |
@@ -115,11 +130,28 @@
 
 <br/>
 
-### Live GitHub Analytics
+### Live Ratings, Stars, Repositories &amp; Languages
 
+<!-- Overall Grade, Stars, Commits & Top Languages -->
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=0-d3y&show_icons=true&count_private=true&bg_color=0d1017&border_color=243047&title_color=f8fafc&text_color=cbd5e1&icon_color=4cc38a&border_radius=12" alt="Eng:SaMi Live GitHub Stats" height="175" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=0-d3y&show_icons=true&count_private=true&bg_color=0d1017&border_color=243047&title_color=f8fafc&text_color=cbd5e1&icon_color=4cc38a&border_radius=12" alt="Eng:SaMi Live GitHub Rating & Stars" height="175" />
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=0-d3y&layout=compact&bg_color=0d1017&border_color=243047&title_color=f8fafc&text_color=cbd5e1&border_radius=12" alt="Eng:SaMi Live Top Languages" height="175" />
+</div>
+
+<br/>
+
+<!-- Repositories per Language, Commits per Language & Productive Time -->
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=0-d3y&theme=github_dark" alt="Repos per Programming Language" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=0-d3y&theme=github_dark" alt="Commits per Programming Language" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=0-d3y&theme=github_dark&utcOffset=3" alt="Coding Activity Hours (UTC+3)" height="170" />
+</div>
+
+<br/>
+
+<!-- 12-Month Profile Summary & Coding Streak -->
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0-d3y&theme=github_dark" alt="Eng:SaMi 12-Month Contribution Summary" width="100%" />
 </div>
 
 <br/>
@@ -136,11 +168,12 @@
 
 <p align="center">
   <sub>
-    Live Yemen leaderboards:
+    Verify all official rankings:
     <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/followers/yemen.md">Yemen Followers</a> ·
-    <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/yemen.md">Public Contributions</a> ·
-    <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/total_contributions/yemen.md">Total Contributions</a> ·
-    <a href="https://committers.top/yemen">Committers.top Yemen</a>
+    <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/yemen.md">Yemen Public Commits</a> ·
+    <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/total_contributions/yemen.md">Yemen Total Commits</a> ·
+    <a href="https://committers.top/yemen">Committers.top Yemen</a> ·
+    <a href="https://gitstar-ranking.com/0-d3y">Gitstar Ranking</a>
   </sub>
 </p>
 
